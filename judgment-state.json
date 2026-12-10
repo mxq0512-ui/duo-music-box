@@ -1,16 +1,16 @@
 {
  "version": 1,
  "experiment_start": "2026-12-10T08:00:00Z",
- "latest_cycle": "2026-12-10T11:00:00Z",
- "updated_at": "2026-12-10T12:13:01Z",
- "tape_lag_hours": 0.21707060112847223,
+ "latest_cycle": "2026-12-10T12:00:00Z",
+ "updated_at": "2026-12-10T13:11:36Z",
+ "tape_lag_hours": 0.1935367449951172,
  "ledgers": {
   "A": {
-   "equity": 95132.50670771387,
-   "realized": -3595.0000000000027,
-   "unrealized": -1272.4932922861342,
+   "equity": 97759.8064831717,
+   "realized": -2765.0000000000073,
+   "unrealized": 524.8064831716994,
    "open_count": 5,
-   "closed_count": 7,
+   "closed_count": 9,
    "positions": [
     {
      "id": "A-00004",
@@ -23,7 +23,7 @@
      "tp": 0.136344,
      "protect_stage": "initial",
      "peak_price": 0.1313,
-     "unrealized": -728.9988558352388,
+     "unrealized": -538.3047292143385,
      "backfill": false
     },
     {
@@ -37,35 +37,7 @@
      "tp": 0.0461568,
      "protect_stage": "initial",
      "peak_price": 0.0479,
-     "unrealized": -21.7013311148095,
-     "backfill": false
-    },
-    {
-     "id": "A-00016",
-     "symbol": "PIEVERSE",
-     "side": "long",
-     "entry_time": "2026-12-10T10:00:00Z",
-     "entry_price": 4.3445,
-     "notional": 50000.0,
-     "sl": 4.25761,
-     "tp": 4.51828,
-     "protect_stage": "initial",
-     "peak_price": 4.3584,
-     "unrealized": -357.8412360455759,
-     "backfill": false
-    },
-    {
-     "id": "A-00022",
-     "symbol": "EDEN",
-     "side": "long",
-     "entry_time": "2026-12-10T11:00:00Z",
-     "entry_price": 0.13554,
-     "notional": 50000.0,
-     "sl": 0.13282919999999998,
-     "tp": 0.1409616,
-     "protect_stage": "initial",
-     "peak_price": 0.13554,
-     "unrealized": -64.63368747233454,
+     "unrealized": -344.0806988352803,
      "backfill": false
     },
     {
@@ -75,21 +47,49 @@
      "entry_time": "2026-12-10T11:00:00Z",
      "entry_price": 0.088,
      "notional": 50000.0,
-     "sl": 0.08624,
+     "sl": 0.090029,
      "tp": 0.09152,
+     "protect_stage": "trailing",
+     "peak_price": 0.0914,
+     "unrealized": 1548.4090909090971,
+     "backfill": false
+    },
+    {
+     "id": "A-00026",
+     "symbol": "EDEN",
+     "side": "long",
+     "entry_time": "2026-12-10T12:00:00Z",
+     "entry_price": 0.14912,
+     "notional": 50000.0,
+     "sl": 0.1461376,
+     "tp": 0.1550848,
      "protect_stage": "initial",
-     "peak_price": 0.088,
-     "unrealized": -99.31818181817556,
+     "peak_price": 0.14912,
+     "unrealized": -79.38304721030009,
+     "backfill": false
+    },
+    {
+     "id": "A-00027",
+     "symbol": "VVV",
+     "side": "long",
+     "entry_time": "2026-12-10T12:00:00Z",
+     "entry_price": 25.861,
+     "notional": 50000.0,
+     "sl": 25.34378,
+     "tp": 26.89544,
+     "protect_stage": "initial",
+     "peak_price": 25.861,
+     "unrealized": -61.83413247747876,
      "backfill": false
     }
    ]
   },
   "B": {
-   "equity": 95424.16248663011,
-   "realized": -3595.0000000000027,
-   "unrealized": -980.8375133698826,
+   "equity": 98359.45818297054,
+   "realized": -1680.0000000000032,
+   "unrealized": 39.45818297053815,
    "open_count": 5,
-   "closed_count": 7,
+   "closed_count": 8,
    "positions": [
     {
      "id": "B-00009",
@@ -102,7 +102,7 @@
      "tp": 0.136344,
      "protect_stage": "initial",
      "peak_price": 0.1313,
-     "unrealized": -728.9988558352388,
+     "unrealized": -538.3047292143385,
      "backfill": false
     },
     {
@@ -116,7 +116,7 @@
      "tp": 0.0461568,
      "protect_stage": "initial",
      "peak_price": 0.0479,
-     "unrealized": -21.7013311148095,
+     "unrealized": -344.0806988352803,
      "backfill": false
     },
     {
@@ -130,22 +130,8 @@
      "tp": 2.634528,
      "protect_stage": "initial",
      "peak_price": 2.72,
-     "unrealized": -66.18545712932404,
+     "unrealized": -547.18243267864,
      "backfill": true
-    },
-    {
-     "id": "B-00024",
-     "symbol": "EDEN",
-     "side": "long",
-     "entry_time": "2026-12-10T11:00:00Z",
-     "entry_price": 0.13554,
-     "notional": 50000.0,
-     "sl": 0.13282919999999998,
-     "tp": 0.1409616,
-     "protect_stage": "initial",
-     "peak_price": 0.13554,
-     "unrealized": -64.63368747233454,
-     "backfill": false
     },
     {
      "id": "B-00025",
@@ -154,11 +140,25 @@
      "entry_time": "2026-12-10T11:00:00Z",
      "entry_price": 0.088,
      "notional": 50000.0,
-     "sl": 0.08624,
+     "sl": 0.090029,
      "tp": 0.09152,
+     "protect_stage": "trailing",
+     "peak_price": 0.0914,
+     "unrealized": 1548.4090909090971,
+     "backfill": false
+    },
+    {
+     "id": "B-00028",
+     "symbol": "EDEN",
+     "side": "long",
+     "entry_time": "2026-12-10T12:00:00Z",
+     "entry_price": 0.14912,
+     "notional": 50000.0,
+     "sl": 0.1461376,
+     "tp": 0.1550848,
      "protect_stage": "initial",
-     "peak_price": 0.088,
-     "unrealized": -99.31818181817556,
+     "peak_price": 0.14912,
+     "unrealized": -79.38304721030009,
      "backfill": false
     }
    ]
@@ -176,21 +176,21 @@
    "tp": 4.51828,
    "protect_stage": "initial",
    "peak_price": 4.3584,
-   "unrealized": -357.8412360455759,
+   "unrealized": -1275.0929335941994,
    "backfill": false,
-   "shadow_pnl": -357.8412360455759,
+   "shadow_pnl": -1085.000000000004,
    "veto_item": "(ii)",
    "veto_reason": "12月14日解锁约33.4M枚，约占流通量274.75M的12.2%，在决策后7天内且超过流通量3%阈值",
-   "status": "open"
+   "status": "closed"
   }
  ],
  "judgment": {
-  "increment_usdt": 0.0,
-  "increment_R": 0.0,
-  "increment_unrealized": 291.65577891625185,
+  "increment_usdt": 1085.000000000004,
+  "increment_R": 1.0850000000000042,
+  "increment_unrealized": -547.18243267864,
   "veto_count": 2,
-  "veto_closed_count": 0,
-  "veto_hit_rate": 0.0,
+  "veto_closed_count": 1,
+  "veto_hit_rate": 1.0,
   "missed_reviews": 0,
   "backfill_pnl": 0.0
  },
@@ -214,10 +214,15 @@
    "t": "2026-12-10T11:00:00Z",
    "A": 95132.50670771387,
    "B": 95588.11435592062
+  },
+  {
+   "t": "2026-12-10T12:00:00Z",
+   "A": 97759.8064831717,
+   "B": 98438.84123018084
   }
  ],
  "identity_check": {
   "ok": true,
-  "max_abs_diff": 0.0
+  "max_abs_diff": 2.2737367544323206e-13
  }
 }
