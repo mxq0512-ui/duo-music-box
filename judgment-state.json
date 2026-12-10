@@ -1,16 +1,16 @@
 {
  "version": 1,
  "experiment_start": "2026-12-10T08:00:00Z",
- "latest_cycle": "2026-12-10T12:00:00Z",
- "updated_at": "2026-12-10T13:11:36Z",
- "tape_lag_hours": 0.1935367449951172,
+ "latest_cycle": "2026-12-10T13:00:00Z",
+ "updated_at": "2026-12-10T14:12:12Z",
+ "tape_lag_hours": 0.2034959713406033,
  "ledgers": {
   "A": {
-   "equity": 97759.8064831717,
-   "realized": -2765.0000000000073,
-   "unrealized": 524.8064831716994,
+   "equity": 97780.57237226627,
+   "realized": -1935.0000000000005,
+   "unrealized": -284.4276277337298,
    "open_count": 5,
-   "closed_count": 9,
+   "closed_count": 11,
    "positions": [
     {
      "id": "A-00004",
@@ -23,7 +23,7 @@
      "tp": 0.136344,
      "protect_stage": "initial",
      "peak_price": 0.1313,
-     "unrealized": -538.3047292143385,
+     "unrealized": -805.276506483601,
      "backfill": false
     },
     {
@@ -37,35 +37,7 @@
      "tp": 0.0461568,
      "protect_stage": "initial",
      "peak_price": 0.0479,
-     "unrealized": -344.0806988352803,
-     "backfill": false
-    },
-    {
-     "id": "A-00023",
-     "symbol": "FET",
-     "side": "long",
-     "entry_time": "2026-12-10T11:00:00Z",
-     "entry_price": 0.088,
-     "notional": 50000.0,
-     "sl": 0.090029,
-     "tp": 0.09152,
-     "protect_stage": "trailing",
-     "peak_price": 0.0914,
-     "unrealized": 1548.4090909090971,
-     "backfill": false
-    },
-    {
-     "id": "A-00026",
-     "symbol": "EDEN",
-     "side": "long",
-     "entry_time": "2026-12-10T12:00:00Z",
-     "entry_price": 0.14912,
-     "notional": 50000.0,
-     "sl": 0.1461376,
-     "tp": 0.1550848,
-     "protect_stage": "initial",
-     "peak_price": 0.14912,
-     "unrealized": -79.38304721030009,
+     "unrealized": -302.4833610648921,
      "backfill": false
     },
     {
@@ -75,21 +47,49 @@
      "entry_time": "2026-12-10T12:00:00Z",
      "entry_price": 25.861,
      "notional": 50000.0,
-     "sl": 25.34378,
+     "sl": 25.861,
      "tp": 26.89544,
+     "protect_stage": "breakeven",
+     "peak_price": 26.522,
+     "unrealized": 866.2042264413574,
+     "backfill": false
+    },
+    {
+     "id": "A-00029",
+     "symbol": "EDEN",
+     "side": "long",
+     "entry_time": "2026-12-10T13:00:00Z",
+     "entry_price": 0.14627,
+     "notional": 50000.0,
+     "sl": 0.14334460000000002,
+     "tp": 0.15212080000000003,
      "protect_stage": "initial",
-     "peak_price": 25.861,
-     "unrealized": -61.83413247747876,
+     "peak_price": 0.14627,
+     "unrealized": -39.08166404594851,
+     "backfill": false
+    },
+    {
+     "id": "A-00030",
+     "symbol": "IOTX",
+     "side": "long",
+     "entry_time": "2026-12-10T13:00:00Z",
+     "entry_price": 0.003875,
+     "notional": 50000.0,
+     "sl": 0.0037975,
+     "tp": 0.00403,
+     "protect_stage": "initial",
+     "peak_price": 0.003875,
+     "unrealized": -3.790322580645622,
      "backfill": false
     }
    ]
   },
   "B": {
-   "equity": 98359.45818297054,
-   "realized": -1680.0000000000032,
-   "unrealized": 39.45818297053815,
+   "equity": 98009.7049348057,
+   "realized": -849.9999999999964,
+   "unrealized": -1140.2950651942922,
    "open_count": 5,
-   "closed_count": 8,
+   "closed_count": 10,
    "positions": [
     {
      "id": "B-00009",
@@ -102,7 +102,7 @@
      "tp": 0.136344,
      "protect_stage": "initial",
      "peak_price": 0.1313,
-     "unrealized": -538.3047292143385,
+     "unrealized": -805.276506483601,
      "backfill": false
     },
     {
@@ -116,7 +116,7 @@
      "tp": 0.0461568,
      "protect_stage": "initial",
      "peak_price": 0.0479,
-     "unrealized": -344.0806988352803,
+     "unrealized": -302.4833610648921,
      "backfill": false
     },
     {
@@ -130,35 +130,35 @@
      "tp": 2.634528,
      "protect_stage": "initial",
      "peak_price": 2.72,
-     "unrealized": -547.18243267864,
+     "unrealized": 10.336788980794786,
      "backfill": true
     },
     {
-     "id": "B-00025",
-     "symbol": "FET",
+     "id": "B-00031",
+     "symbol": "EDEN",
      "side": "long",
-     "entry_time": "2026-12-10T11:00:00Z",
-     "entry_price": 0.088,
+     "entry_time": "2026-12-10T13:00:00Z",
+     "entry_price": 0.14627,
      "notional": 50000.0,
-     "sl": 0.090029,
-     "tp": 0.09152,
-     "protect_stage": "trailing",
-     "peak_price": 0.0914,
-     "unrealized": 1548.4090909090971,
+     "sl": 0.14334460000000002,
+     "tp": 0.15212080000000003,
+     "protect_stage": "initial",
+     "peak_price": 0.14627,
+     "unrealized": -39.08166404594851,
      "backfill": false
     },
     {
-     "id": "B-00028",
-     "symbol": "EDEN",
+     "id": "B-00032",
+     "symbol": "IOTX",
      "side": "long",
-     "entry_time": "2026-12-10T12:00:00Z",
-     "entry_price": 0.14912,
+     "entry_time": "2026-12-10T13:00:00Z",
+     "entry_price": 0.003875,
      "notional": 50000.0,
-     "sl": 0.1461376,
-     "tp": 0.1550848,
+     "sl": 0.0037975,
+     "tp": 0.00403,
      "protect_stage": "initial",
-     "peak_price": 0.14912,
-     "unrealized": -79.38304721030009,
+     "peak_price": 0.003875,
+     "unrealized": -3.790322580645622,
      "backfill": false
     }
    ]
@@ -176,7 +176,7 @@
    "tp": 4.51828,
    "protect_stage": "initial",
    "peak_price": 4.3584,
-   "unrealized": -1275.0929335941994,
+   "unrealized": 544.4490159972397,
    "backfill": false,
    "shadow_pnl": -1085.000000000004,
    "veto_item": "(ii)",
@@ -187,7 +187,7 @@
  "judgment": {
   "increment_usdt": 1085.000000000004,
   "increment_R": 1.0850000000000042,
-  "increment_unrealized": -547.18243267864,
+  "increment_unrealized": 10.336788980794786,
   "veto_count": 2,
   "veto_closed_count": 1,
   "veto_hit_rate": 1.0,
@@ -219,6 +219,11 @@
    "t": "2026-12-10T12:00:00Z",
    "A": 97759.8064831717,
    "B": 98438.84123018084
+  },
+  {
+   "t": "2026-12-10T13:00:00Z",
+   "A": 97780.57237226627,
+   "B": 98052.57692143231
   }
  ],
  "identity_check": {
