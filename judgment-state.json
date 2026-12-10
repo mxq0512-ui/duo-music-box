@@ -1,0 +1,41 @@
+{
+ "version": 1,
+ "experiment_start": null,
+ "latest_cycle": null,
+ "updated_at": "2026-12-10T07:06:12Z",
+ "tape_lag_hours": 31.103588912217884,
+ "ledgers": {
+  "A": {
+   "equity": 100000.0,
+   "realized": 0.0,
+   "unrealized": 0.0,
+   "open_count": 0,
+   "closed_count": 0,
+   "positions": []
+  },
+  "B": {
+   "equity": 100000.0,
+   "realized": 0.0,
+   "unrealized": 0.0,
+   "open_count": 0,
+   "closed_count": 0,
+   "positions": []
+  }
+ },
+ "ghosts": [],
+ "judgment": {
+  "increment_usdt": 0.0,
+  "increment_R": 0.0,
+  "increment_unrealized": 0.0,
+  "veto_count": 0,
+  "veto_closed_count": 0,
+  "veto_hit_rate": 0.0,
+  "missed_reviews": 0,
+  "backfill_pnl": 0.0
+ },
+ "equity_curve": [],
+ "identity_check": {
+  "ok": true,
+  "max_abs_diff": 0.0
+ }
+}
