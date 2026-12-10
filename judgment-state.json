@@ -1,25 +1,167 @@
 {
  "version": 1,
- "experiment_start": null,
- "latest_cycle": null,
- "updated_at": "2026-12-10T08:09:49Z",
- "tape_lag_hours": 0.16363020080566407,
+ "experiment_start": "2026-12-10T08:00:00Z",
+ "latest_cycle": "2026-12-10T08:00:00Z",
+ "updated_at": "2026-12-10T09:13:21Z",
+ "tape_lag_hours": 0.22277231085883248,
  "ledgers": {
   "A": {
-   "equity": 100000.0,
+   "equity": 99928.74427726571,
    "realized": 0.0,
-   "unrealized": 0.0,
-   "open_count": 0,
+   "unrealized": -71.25572273428884,
+   "open_count": 5,
    "closed_count": 0,
-   "positions": []
+   "positions": [
+    {
+     "id": "A-00001",
+     "symbol": "EDEN",
+     "side": "long",
+     "entry_time": "2026-12-10T08:00:00Z",
+     "entry_price": 0.13995,
+     "notional": 50000.0,
+     "sl": 0.137151,
+     "tp": 0.14554799999999998,
+     "protect_stage": "initial",
+     "peak_price": 0.13995,
+     "unrealized": 0.3724544480203633,
+     "backfill": false
+    },
+    {
+     "id": "A-00002",
+     "symbol": "FET",
+     "side": "long",
+     "entry_time": "2026-12-10T08:00:00Z",
+     "entry_price": 0.0915,
+     "notional": 50000.0,
+     "sl": 0.08967,
+     "tp": 0.09516,
+     "protect_stage": "initial",
+     "peak_price": 0.0915,
+     "unrealized": 12.14480874317097,
+     "backfill": false
+    },
+    {
+     "id": "A-00003",
+     "symbol": "ONDO",
+     "side": "long",
+     "entry_time": "2026-12-10T08:00:00Z",
+     "entry_price": 0.232,
+     "notional": 50000.0,
+     "sl": 0.22736,
+     "tp": 0.24128000000000002,
+     "protect_stage": "initial",
+     "peak_price": 0.232,
+     "unrealized": 0.6034482758573247,
+     "backfill": false
+    },
+    {
+     "id": "A-00004",
+     "symbol": "ADA",
+     "side": "long",
+     "entry_time": "2026-12-10T08:00:00Z",
+     "entry_price": 0.1311,
+     "notional": 50000.0,
+     "sl": 0.12847799999999998,
+     "tp": 0.136344,
+     "protect_stage": "initial",
+     "peak_price": 0.1311,
+     "unrealized": -42.5,
+     "backfill": false
+    },
+    {
+     "id": "A-00005",
+     "symbol": "ZEC",
+     "side": "long",
+     "entry_time": "2026-12-10T08:00:00Z",
+     "entry_price": 801.84,
+     "notional": 50000.0,
+     "sl": 785.8032000000001,
+     "tp": 833.9136000000001,
+     "protect_stage": "initial",
+     "peak_price": 801.84,
+     "unrealized": -41.87643420133749,
+     "backfill": false
+    }
+   ]
   },
   "B": {
-   "equity": 100000.0,
+   "equity": 99928.74427726571,
    "realized": 0.0,
-   "unrealized": 0.0,
-   "open_count": 0,
+   "unrealized": -71.25572273428884,
+   "open_count": 5,
    "closed_count": 0,
-   "positions": []
+   "positions": [
+    {
+     "id": "B-00006",
+     "symbol": "EDEN",
+     "side": "long",
+     "entry_time": "2026-12-10T08:00:00Z",
+     "entry_price": 0.13995,
+     "notional": 50000.0,
+     "sl": 0.137151,
+     "tp": 0.14554799999999998,
+     "protect_stage": "initial",
+     "peak_price": 0.13995,
+     "unrealized": 0.3724544480203633,
+     "backfill": false
+    },
+    {
+     "id": "B-00007",
+     "symbol": "FET",
+     "side": "long",
+     "entry_time": "2026-12-10T08:00:00Z",
+     "entry_price": 0.0915,
+     "notional": 50000.0,
+     "sl": 0.08967,
+     "tp": 0.09516,
+     "protect_stage": "initial",
+     "peak_price": 0.0915,
+     "unrealized": 12.14480874317097,
+     "backfill": false
+    },
+    {
+     "id": "B-00008",
+     "symbol": "ONDO",
+     "side": "long",
+     "entry_time": "2026-12-10T08:00:00Z",
+     "entry_price": 0.232,
+     "notional": 50000.0,
+     "sl": 0.22736,
+     "tp": 0.24128000000000002,
+     "protect_stage": "initial",
+     "peak_price": 0.232,
+     "unrealized": 0.6034482758573247,
+     "backfill": false
+    },
+    {
+     "id": "B-00009",
+     "symbol": "ADA",
+     "side": "long",
+     "entry_time": "2026-12-10T08:00:00Z",
+     "entry_price": 0.1311,
+     "notional": 50000.0,
+     "sl": 0.12847799999999998,
+     "tp": 0.136344,
+     "protect_stage": "initial",
+     "peak_price": 0.1311,
+     "unrealized": -42.5,
+     "backfill": false
+    },
+    {
+     "id": "B-00010",
+     "symbol": "ZEC",
+     "side": "long",
+     "entry_time": "2026-12-10T08:00:00Z",
+     "entry_price": 801.84,
+     "notional": 50000.0,
+     "sl": 785.8032000000001,
+     "tp": 833.9136000000001,
+     "protect_stage": "initial",
+     "peak_price": 801.84,
+     "unrealized": -41.87643420133749,
+     "backfill": false
+    }
+   ]
   }
  },
  "ghosts": [],
@@ -27,13 +169,19 @@
   "increment_usdt": 0.0,
   "increment_R": 0.0,
   "increment_unrealized": 0.0,
-  "veto_count": 0,
+  "veto_count": 1,
   "veto_closed_count": 0,
   "veto_hit_rate": 0.0,
   "missed_reviews": 0,
   "backfill_pnl": 0.0
  },
- "equity_curve": [],
+ "equity_curve": [
+  {
+   "t": "2026-12-10T08:00:00Z",
+   "A": 99928.74427726571,
+   "B": 100000.0
+  }
+ ],
  "identity_check": {
   "ok": true,
   "max_abs_diff": 0.0
