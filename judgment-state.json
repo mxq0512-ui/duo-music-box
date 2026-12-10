@@ -1,31 +1,17 @@
 {
  "version": 1,
  "experiment_start": "2026-12-10T08:00:00Z",
- "latest_cycle": "2026-12-10T09:00:00Z",
- "updated_at": "2026-12-10T10:13:51Z",
- "tape_lag_hours": 0.23092715664333768,
+ "latest_cycle": "2026-12-10T10:00:00Z",
+ "updated_at": "2026-12-10T11:13:13Z",
+ "tape_lag_hours": 0.22047942640516494,
  "ledgers": {
   "A": {
-   "equity": 98356.84963786716,
-   "realized": 829.9999999999982,
-   "unrealized": -2473.150362132851,
+   "equity": 97476.88497127229,
+   "realized": -1425.0000000000011,
+   "unrealized": -1098.1150287277126,
    "open_count": 5,
-   "closed_count": 2,
+   "closed_count": 5,
    "positions": [
-    {
-     "id": "A-00003",
-     "symbol": "ONDO",
-     "side": "long",
-     "entry_time": "2026-12-10T08:00:00Z",
-     "entry_price": 0.232,
-     "notional": 50000.0,
-     "sl": 0.22736,
-     "tp": 0.24128000000000002,
-     "protect_stage": "initial",
-     "peak_price": 0.2324,
-     "unrealized": -775.2586206896582,
-     "backfill": false
-    },
     {
      "id": "A-00004",
      "symbol": "ADA",
@@ -37,35 +23,7 @@
      "tp": 0.136344,
      "protect_stage": "initial",
      "peak_price": 0.1313,
-     "unrealized": -805.276506483601,
-     "backfill": false
-    },
-    {
-     "id": "A-00005",
-     "symbol": "ZEC",
-     "side": "long",
-     "entry_time": "2026-12-10T08:00:00Z",
-     "entry_price": 801.84,
-     "notional": 50000.0,
-     "sl": 785.8032000000001,
-     "tp": 833.9136000000001,
-     "protect_stage": "initial",
-     "peak_price": 805.52,
-     "unrealized": -807.6152349595918,
-     "backfill": false
-    },
-    {
-     "id": "A-00011",
-     "symbol": "EDEN",
-     "side": "long",
-     "entry_time": "2026-12-10T09:00:00Z",
-     "entry_price": 0.13722,
-     "notional": 50000.0,
-     "sl": 0.1344756,
-     "tp": 0.14270880000000002,
-     "protect_stage": "initial",
-     "peak_price": 0.13722,
-     "unrealized": -42.5,
+     "unrealized": -957.8318077803149,
      "backfill": false
     },
     {
@@ -78,33 +36,61 @@
      "sl": 0.0490416,
      "tp": 0.0461568,
      "protect_stage": "initial",
-     "peak_price": 0.04808,
-     "unrealized": -42.5,
+     "peak_price": 0.04791,
+     "unrealized": -21.7013311148095,
+     "backfill": false
+    },
+    {
+     "id": "A-00015",
+     "symbol": "EDEN",
+     "side": "long",
+     "entry_time": "2026-12-10T10:00:00Z",
+     "entry_price": 0.14002,
+     "notional": 50000.0,
+     "sl": 0.1372196,
+     "tp": 0.14562080000000002,
+     "protect_stage": "initial",
+     "peak_price": 0.14002,
+     "unrealized": -49.64183688044288,
+     "backfill": false
+    },
+    {
+     "id": "A-00016",
+     "symbol": "PIEVERSE",
+     "side": "long",
+     "entry_time": "2026-12-10T10:00:00Z",
+     "entry_price": 4.3445,
+     "notional": 50000.0,
+     "sl": 4.25761,
+     "tp": 4.51828,
+     "protect_stage": "initial",
+     "peak_price": 4.3445,
+     "unrealized": -64.36672804695607,
+     "backfill": false
+    },
+    {
+     "id": "A-00017",
+     "symbol": "IOTX",
+     "side": "long",
+     "entry_time": "2026-12-10T10:00:00Z",
+     "entry_price": 0.003955,
+     "notional": 50000.0,
+     "sl": 0.0038759000000000003,
+     "tp": 0.0041132,
+     "protect_stage": "initial",
+     "peak_price": 0.003955,
+     "unrealized": -4.573324905189246,
      "backfill": false
     }
    ]
   },
   "B": {
-   "equity": 98356.84963786716,
-   "realized": 829.9999999999982,
-   "unrealized": -2473.150362132851,
+   "equity": 97480.53211691207,
+   "realized": -1425.0000000000011,
+   "unrealized": -1094.4678830879257,
    "open_count": 5,
-   "closed_count": 2,
+   "closed_count": 5,
    "positions": [
-    {
-     "id": "B-00008",
-     "symbol": "ONDO",
-     "side": "long",
-     "entry_time": "2026-12-10T08:00:00Z",
-     "entry_price": 0.232,
-     "notional": 50000.0,
-     "sl": 0.22736,
-     "tp": 0.24128000000000002,
-     "protect_stage": "initial",
-     "peak_price": 0.2324,
-     "unrealized": -775.2586206896582,
-     "backfill": false
-    },
     {
      "id": "B-00009",
      "symbol": "ADA",
@@ -116,35 +102,7 @@
      "tp": 0.136344,
      "protect_stage": "initial",
      "peak_price": 0.1313,
-     "unrealized": -805.276506483601,
-     "backfill": false
-    },
-    {
-     "id": "B-00010",
-     "symbol": "ZEC",
-     "side": "long",
-     "entry_time": "2026-12-10T08:00:00Z",
-     "entry_price": 801.84,
-     "notional": 50000.0,
-     "sl": 785.8032000000001,
-     "tp": 833.9136000000001,
-     "protect_stage": "initial",
-     "peak_price": 805.52,
-     "unrealized": -807.6152349595918,
-     "backfill": false
-    },
-    {
-     "id": "B-00013",
-     "symbol": "EDEN",
-     "side": "long",
-     "entry_time": "2026-12-10T09:00:00Z",
-     "entry_price": 0.13722,
-     "notional": 50000.0,
-     "sl": 0.1344756,
-     "tp": 0.14270880000000002,
-     "protect_stage": "initial",
-     "peak_price": 0.13722,
-     "unrealized": -42.5,
+     "unrealized": -957.8318077803149,
      "backfill": false
     },
     {
@@ -157,19 +115,80 @@
      "sl": 0.0490416,
      "tp": 0.0461568,
      "protect_stage": "initial",
-     "peak_price": 0.04808,
-     "unrealized": -42.5,
+     "peak_price": 0.04791,
+     "unrealized": -21.7013311148095,
      "backfill": false
+    },
+    {
+     "id": "B-00019",
+     "symbol": "EDEN",
+     "side": "long",
+     "entry_time": "2026-12-10T10:00:00Z",
+     "entry_price": 0.14002,
+     "notional": 50000.0,
+     "sl": 0.1372196,
+     "tp": 0.14562080000000002,
+     "protect_stage": "initial",
+     "peak_price": 0.14002,
+     "unrealized": -49.64183688044288,
+     "backfill": false
+    },
+    {
+     "id": "B-00020",
+     "symbol": "IOTX",
+     "side": "long",
+     "entry_time": "2026-12-10T10:00:00Z",
+     "entry_price": 0.003955,
+     "notional": 50000.0,
+     "sl": 0.0038759000000000003,
+     "tp": 0.0041132,
+     "protect_stage": "initial",
+     "peak_price": 0.003955,
+     "unrealized": -4.573324905189246,
+     "backfill": false
+    },
+    {
+     "id": "B-00021",
+     "symbol": "NEAR",
+     "side": "short",
+     "entry_time": "2026-12-10T10:00:00Z",
+     "entry_price": 2.7443,
+     "notional": 50000.0,
+     "sl": 2.799186,
+     "tp": 2.634528,
+     "protect_stage": "initial",
+     "peak_price": 2.7443,
+     "unrealized": -60.71958240716922,
+     "backfill": true
     }
    ]
   }
  },
- "ghosts": [],
+ "ghosts": [
+  {
+   "id": "ghost-00018",
+   "symbol": "PIEVERSE",
+   "side": "long",
+   "entry_time": "2026-12-10T10:00:00Z",
+   "entry_price": 4.3445,
+   "notional": 50000.0,
+   "sl": 4.25761,
+   "tp": 4.51828,
+   "protect_stage": "initial",
+   "peak_price": 4.3445,
+   "unrealized": -64.36672804695607,
+   "backfill": false,
+   "shadow_pnl": -64.36672804695607,
+   "veto_item": "(ii)",
+   "veto_reason": "12月14日解锁约33.4M枚，约占流通量274.75M的12.2%，在决策后7天内且超过流通量3%阈值",
+   "status": "open"
+  }
+ ],
  "judgment": {
   "increment_usdt": 0.0,
   "increment_R": 0.0,
-  "increment_unrealized": 0.0,
-  "veto_count": 1,
+  "increment_unrealized": 3.6471456397868494,
+  "veto_count": 2,
   "veto_closed_count": 0,
   "veto_hit_rate": 0.0,
   "missed_reviews": 0,
@@ -185,6 +204,11 @@
    "t": "2026-12-10T09:00:00Z",
    "A": 98356.84963786716,
    "B": 98441.84963786716
+  },
+  {
+   "t": "2026-12-10T10:00:00Z",
+   "A": 97476.88497127229,
+   "B": 97595.46686110487
   }
  ],
  "identity_check": {
