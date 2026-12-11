@@ -1,16 +1,16 @@
 {
  "version": 1,
  "experiment_start": "2026-12-10T08:00:00Z",
- "latest_cycle": "2026-12-11T07:00:00Z",
- "updated_at": "2026-12-11T08:12:21Z",
- "tape_lag_hours": 0.20602476752387153,
+ "latest_cycle": "2026-12-11T08:00:00Z",
+ "updated_at": "2026-12-11T09:12:18Z",
+ "tape_lag_hours": 0.20514029025607639,
  "ledgers": {
   "A": {
-   "equity": 95201.18193630777,
-   "realized": -8017.799858216131,
-   "unrealized": 3218.981794523908,
+   "equity": 97703.98490083615,
+   "realized": -6092.980375927297,
+   "unrealized": 3796.965276763445,
    "open_count": 5,
-   "closed_count": 27,
+   "closed_count": 28,
    "positions": [
     {
      "id": "A-00048",
@@ -19,11 +19,11 @@
      "entry_time": "2026-12-10T16:00:00Z",
      "entry_price": 0.04757,
      "notional": 50000.0,
-     "sl": 0.0485214,
+     "sl": 0.04757,
      "tp": 0.0456672,
-     "protect_stage": "initial",
-     "peak_price": 0.04665,
-     "unrealized": 386.6347172587772,
+     "protect_stage": "breakeven",
+     "peak_price": 0.0466,
+     "unrealized": 839.5727601429477,
      "backfill": false
     },
     {
@@ -36,22 +36,8 @@
      "sl": 5.687,
      "tp": 5.45952,
      "protect_stage": "breakeven",
-     "peak_price": 5.525,
-     "unrealized": 826.4284473360314,
-     "backfill": false
-    },
-    {
-     "id": "A-00057",
-     "symbol": "TAO",
-     "side": "short",
-     "entry_time": "2026-12-10T19:00:00Z",
-     "entry_price": 146.8,
-     "notional": 50000.0,
-     "sl": 144.33299999999997,
-     "tp": 140.928,
-     "protect_stage": "trailing",
-     "peak_price": 142.2,
-     "unrealized": 1293.251021798367,
+     "peak_price": 5.522,
+     "unrealized": 1211.1992016880665,
      "backfill": false
     },
     {
@@ -61,11 +47,11 @@
      "entry_time": "2026-12-11T00:00:00Z",
      "entry_price": 57.95,
      "notional": 50000.0,
-     "sl": 59.109,
+     "sl": 57.95,
      "tp": 55.632,
-     "protect_stage": "initial",
-     "peak_price": 57.32,
-     "unrealized": 233.60008628127719,
+     "protect_stage": "breakeven",
+     "peak_price": 56.6,
+     "unrealized": 1096.1783226919763,
      "backfill": false
     },
     {
@@ -78,18 +64,32 @@
      "sl": 7.235880000000001,
      "tp": 6.81024,
      "protect_stage": "initial",
-     "peak_price": 7.004,
-     "unrealized": 479.0675218494554,
+     "peak_price": 6.965,
+     "unrealized": 692.8638497321687,
+     "backfill": false
+    },
+    {
+     "id": "A-00065",
+     "symbol": "ETH",
+     "side": "short",
+     "entry_time": "2026-12-11T08:00:00Z",
+     "entry_price": 1433.25,
+     "notional": 50000.0,
+     "sl": 1461.915,
+     "tp": 1375.9199999999998,
+     "protect_stage": "initial",
+     "peak_price": 1433.25,
+     "unrealized": -42.84885749171432,
      "backfill": false
     }
    ]
   },
   "B": {
-   "equity": 93286.18193630777,
-   "realized": -9932.79985821613,
-   "unrealized": 3218.981794523908,
+   "equity": 95788.98490083615,
+   "realized": -8007.980375927297,
+   "unrealized": 3796.965276763445,
    "open_count": 5,
-   "closed_count": 26,
+   "closed_count": 27,
    "positions": [
     {
      "id": "B-00051",
@@ -98,11 +98,11 @@
      "entry_time": "2026-12-10T16:00:00Z",
      "entry_price": 0.04757,
      "notional": 50000.0,
-     "sl": 0.0485214,
+     "sl": 0.04757,
      "tp": 0.0456672,
-     "protect_stage": "initial",
-     "peak_price": 0.04665,
-     "unrealized": 386.6347172587772,
+     "protect_stage": "breakeven",
+     "peak_price": 0.0466,
+     "unrealized": 839.5727601429477,
      "backfill": false
     },
     {
@@ -115,22 +115,8 @@
      "sl": 5.687,
      "tp": 5.45952,
      "protect_stage": "breakeven",
-     "peak_price": 5.525,
-     "unrealized": 826.4284473360314,
-     "backfill": false
-    },
-    {
-     "id": "B-00058",
-     "symbol": "TAO",
-     "side": "short",
-     "entry_time": "2026-12-10T19:00:00Z",
-     "entry_price": 146.8,
-     "notional": 50000.0,
-     "sl": 144.33299999999997,
-     "tp": 140.928,
-     "protect_stage": "trailing",
-     "peak_price": 142.2,
-     "unrealized": 1293.251021798367,
+     "peak_price": 5.522,
+     "unrealized": 1211.1992016880665,
      "backfill": false
     },
     {
@@ -140,11 +126,11 @@
      "entry_time": "2026-12-11T00:00:00Z",
      "entry_price": 57.95,
      "notional": 50000.0,
-     "sl": 59.109,
+     "sl": 57.95,
      "tp": 55.632,
-     "protect_stage": "initial",
-     "peak_price": 57.32,
-     "unrealized": 233.60008628127719,
+     "protect_stage": "breakeven",
+     "peak_price": 56.6,
+     "unrealized": 1096.1783226919763,
      "backfill": false
     },
     {
@@ -157,8 +143,22 @@
      "sl": 7.235880000000001,
      "tp": 6.81024,
      "protect_stage": "initial",
-     "peak_price": 7.004,
-     "unrealized": 479.0675218494554,
+     "peak_price": 6.965,
+     "unrealized": 692.8638497321687,
+     "backfill": false
+    },
+    {
+     "id": "B-00066",
+     "symbol": "ETH",
+     "side": "short",
+     "entry_time": "2026-12-11T08:00:00Z",
+     "entry_price": 1433.25,
+     "notional": 50000.0,
+     "sl": 1461.915,
+     "tp": 1375.9199999999998,
+     "protect_stage": "initial",
+     "peak_price": 1433.25,
+     "unrealized": -42.84885749171432,
      "backfill": false
     }
    ]
@@ -176,7 +176,7 @@
    "tp": 4.51828,
    "protect_stage": "initial",
    "peak_price": 4.3584,
-   "unrealized": 3016.8535504661086,
+   "unrealized": 789.3956961675638,
    "backfill": false,
    "shadow_pnl": -1085.000000000004,
    "veto_item": "(ii)",
@@ -314,6 +314,11 @@
    "t": "2026-12-11T07:00:00Z",
    "A": 95201.18193630777,
    "B": 93286.18193630777
+  },
+  {
+   "t": "2026-12-11T08:00:00Z",
+   "A": 97703.98490083615,
+   "B": 95831.83375832786
   }
  ],
  "identity_check": {
