@@ -1,31 +1,17 @@
 {
  "version": 1,
  "experiment_start": "2026-12-10T08:00:00Z",
- "latest_cycle": "2026-12-11T03:00:00Z",
- "updated_at": "2026-12-11T04:13:14Z",
- "tape_lag_hours": 0.2206764927842882,
+ "latest_cycle": "2026-12-11T04:00:00Z",
+ "updated_at": "2026-12-11T05:14:02Z",
+ "tape_lag_hours": 0.23389822862413195,
  "ledgers": {
   "A": {
-   "equity": 95185.14945654795,
-   "realized": -7921.343633374026,
-   "unrealized": 3106.4930899219767,
+   "equity": 93694.96636005702,
+   "realized": -8017.799858216131,
+   "unrealized": 1712.7662182731563,
    "open_count": 5,
-   "closed_count": 26,
+   "closed_count": 27,
    "positions": [
-    {
-     "id": "A-00035",
-     "symbol": "XLM",
-     "side": "short",
-     "entry_time": "2026-12-10T14:00:00Z",
-     "entry_price": 0.11875,
-     "notional": 50000.0,
-     "sl": 0.121125,
-     "tp": 0.11399999999999999,
-     "protect_stage": "initial",
-     "peak_price": 0.11649,
-     "unrealized": 800.7806172631538,
-     "backfill": false
-    },
     {
      "id": "A-00048",
      "symbol": "DOGE",
@@ -37,7 +23,7 @@
      "tp": 0.0456672,
      "protect_stage": "initial",
      "peak_price": 0.04665,
-     "unrealized": 481.2321526171961,
+     "unrealized": 292.0372819003582,
      "backfill": false
     },
     {
@@ -51,7 +37,7 @@
      "tp": 5.45952,
      "protect_stage": "breakeven",
      "peak_price": 5.525,
-     "unrealized": 703.3407033585368,
+     "unrealized": 571.460977668369,
      "backfill": false
     },
     {
@@ -64,8 +50,8 @@
      "sl": 146.8,
      "tp": 140.928,
      "protect_stage": "breakeven",
-     "peak_price": 143.3,
-     "unrealized": 1120.4989782016366,
+     "peak_price": 142.5,
+     "unrealized": 918.5916212534099,
      "backfill": false
     },
     {
@@ -78,33 +64,33 @@
      "sl": 59.109,
      "tp": 55.632,
      "protect_stage": "initial",
-     "peak_price": 57.79,
-     "unrealized": 0.6406384814532018,
+     "peak_price": 57.43,
+     "unrealized": -33.87187230370568,
+     "backfill": false
+    },
+    {
+     "id": "A-00063",
+     "symbol": "LINK",
+     "side": "short",
+     "entry_time": "2026-12-11T04:00:00Z",
+     "entry_price": 7.094,
+     "notional": 50000.0,
+     "sl": 7.235880000000001,
+     "tp": 6.81024,
+     "protect_stage": "initial",
+     "peak_price": 7.094,
+     "unrealized": -35.45179024527535,
      "backfill": false
     }
    ]
   },
   "B": {
-   "equity": 93270.14945654795,
-   "realized": -9836.343633374025,
-   "unrealized": 3106.4930899219767,
+   "equity": 91779.96636005702,
+   "realized": -9932.79985821613,
+   "unrealized": 1712.7662182731563,
    "open_count": 5,
-   "closed_count": 25,
+   "closed_count": 26,
    "positions": [
-    {
-     "id": "B-00040",
-     "symbol": "XLM",
-     "side": "short",
-     "entry_time": "2026-12-10T14:00:00Z",
-     "entry_price": 0.11875,
-     "notional": 50000.0,
-     "sl": 0.121125,
-     "tp": 0.11399999999999999,
-     "protect_stage": "initial",
-     "peak_price": 0.11649,
-     "unrealized": 800.7806172631538,
-     "backfill": false
-    },
     {
      "id": "B-00051",
      "symbol": "DOGE",
@@ -116,7 +102,7 @@
      "tp": 0.0456672,
      "protect_stage": "initial",
      "peak_price": 0.04665,
-     "unrealized": 481.2321526171961,
+     "unrealized": 292.0372819003582,
      "backfill": false
     },
     {
@@ -130,7 +116,7 @@
      "tp": 5.45952,
      "protect_stage": "breakeven",
      "peak_price": 5.525,
-     "unrealized": 703.3407033585368,
+     "unrealized": 571.460977668369,
      "backfill": false
     },
     {
@@ -143,8 +129,8 @@
      "sl": 146.8,
      "tp": 140.928,
      "protect_stage": "breakeven",
-     "peak_price": 143.3,
-     "unrealized": 1120.4989782016366,
+     "peak_price": 142.5,
+     "unrealized": 918.5916212534099,
      "backfill": false
     },
     {
@@ -157,8 +143,22 @@
      "sl": 59.109,
      "tp": 55.632,
      "protect_stage": "initial",
-     "peak_price": 57.79,
-     "unrealized": 0.6406384814532018,
+     "peak_price": 57.43,
+     "unrealized": -33.87187230370568,
+     "backfill": false
+    },
+    {
+     "id": "B-00064",
+     "symbol": "LINK",
+     "side": "short",
+     "entry_time": "2026-12-11T04:00:00Z",
+     "entry_price": 7.094,
+     "notional": 50000.0,
+     "sl": 7.235880000000001,
+     "tp": 6.81024,
+     "protect_stage": "initial",
+     "peak_price": 7.094,
+     "unrealized": -35.45179024527535,
      "backfill": false
     }
    ]
@@ -176,7 +176,7 @@
    "tp": 4.51828,
    "protect_stage": "initial",
    "peak_price": 4.3584,
-   "unrealized": 594.2502589480905,
+   "unrealized": 473.4078144780766,
    "backfill": false,
    "shadow_pnl": -1085.000000000004,
    "veto_item": "(ii)",
@@ -294,6 +294,11 @@
    "t": "2026-12-11T03:00:00Z",
    "A": 95185.14945654795,
    "B": 93270.14945654795
+  },
+  {
+   "t": "2026-12-11T04:00:00Z",
+   "A": 93694.96636005702,
+   "B": 91815.4181503023
   }
  ],
  "identity_check": {
