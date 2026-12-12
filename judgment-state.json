@@ -2,8 +2,8 @@
  "version": 1,
  "experiment_start": "2026-12-10T08:00:00Z",
  "latest_cycle": "2026-12-12T03:00:00Z",
- "updated_at": "2026-12-12T04:11:43Z",
- "tape_lag_hours": 0.19543856641981336,
+ "updated_at": "2026-12-12T04:41:45Z",
+ "tape_lag_hours": 0.1958789910888672,
  "ledgers": {
   "A": {
    "equity": 90966.90434487259,
