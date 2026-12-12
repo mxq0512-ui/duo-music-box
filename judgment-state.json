@@ -1,16 +1,16 @@
 {
  "version": 1,
  "experiment_start": "2026-12-10T08:00:00Z",
- "latest_cycle": "2026-12-12T12:00:00Z",
- "updated_at": "2026-12-12T13:49:18Z",
- "tape_lag_hours": 0.07193482055664062,
+ "latest_cycle": "2026-12-12T13:00:00Z",
+ "updated_at": "2026-12-12T14:13:11Z",
+ "tape_lag_hours": 0.2197391689046224,
  "ledgers": {
   "A": {
-   "equity": 81132.00767693776,
-   "realized": -19463.770912413398,
-   "unrealized": 595.7785893511659,
+   "equity": 81614.59933874669,
+   "realized": -19548.770912413398,
+   "unrealized": 1163.3702511600825,
    "open_count": 5,
-   "closed_count": 65,
+   "closed_count": 66,
    "positions": [
     {
      "id": "A-00092",
@@ -19,11 +19,11 @@
      "entry_time": "2026-12-11T19:00:00Z",
      "entry_price": 0.2192,
      "notional": 50000.0,
-     "sl": 0.223584,
+     "sl": 0.2192,
      "tp": 0.210432,
-     "protect_stage": "initial",
-     "peak_price": 0.2157,
-     "unrealized": 621.7686313868644,
+     "protect_stage": "breakeven",
+     "peak_price": 0.2147,
+     "unrealized": 758.6299452554751,
      "backfill": false
     },
     {
@@ -36,8 +36,8 @@
      "sl": 37.7496,
      "tp": 40.06080000000001,
      "protect_stage": "initial",
-     "peak_price": 38.95,
-     "unrealized": 360.4311059189968,
+     "peak_price": 39.17,
+     "unrealized": 412.35218587745885,
      "backfill": false
     },
     {
@@ -51,7 +51,7 @@
      "tp": 6.08192,
      "protect_stage": "initial",
      "peak_price": 5.877,
-     "unrealized": -487.09644322845077,
+     "unrealized": -324.64774281805296,
      "backfill": false
     },
     {
@@ -64,32 +64,32 @@
      "sl": 0.120638,
      "tp": 0.128024,
      "protect_stage": "initial",
-     "peak_price": 0.12359,
-     "unrealized": 156.52518277823083,
+     "peak_price": 0.12449,
+     "unrealized": 404.29122664500557,
      "backfill": false
     },
     {
-     "id": "A-00139",
+     "id": "A-00142",
      "symbol": "BTW",
      "side": "long",
-     "entry_time": "2026-12-12T12:00:00Z",
-     "entry_price": 4.292171,
+     "entry_time": "2026-12-12T13:00:00Z",
+     "entry_price": 4.346965,
      "notional": 50000.0,
-     "sl": 4.20632758,
-     "tp": 4.46385784,
+     "sl": 4.2600257,
+     "tp": 4.5208436,
      "protect_stage": "initial",
-     "peak_price": 4.292171,
-     "unrealized": -55.849887504475305,
+     "peak_price": 4.346965,
+     "unrealized": -87.25536379980412,
      "backfill": false
     }
    ]
   },
   "B": {
-   "equity": 82539.15151080869,
-   "realized": -17293.770912413394,
-   "unrealized": -167.07757677791096,
+   "equity": 81706.06231962699,
+   "realized": -18463.770912413394,
+   "unrealized": 169.83323204039044,
    "open_count": 5,
-   "closed_count": 63,
+   "closed_count": 65,
    "positions": [
     {
      "id": "B-00095",
@@ -98,11 +98,11 @@
      "entry_time": "2026-12-11T19:00:00Z",
      "entry_price": 0.2192,
      "notional": 50000.0,
-     "sl": 0.223584,
+     "sl": 0.2192,
      "tp": 0.210432,
-     "protect_stage": "initial",
-     "peak_price": 0.2157,
-     "unrealized": 621.7686313868644,
+     "protect_stage": "breakeven",
+     "peak_price": 0.2147,
+     "unrealized": 758.6299452554751,
      "backfill": false
     },
     {
@@ -116,7 +116,7 @@
      "tp": 55.48799999999999,
      "protect_stage": "initial",
      "peak_price": 57.61,
-     "unrealized": -197.06394636678175,
+     "unrealized": -127.85979411764829,
      "backfill": true
     },
     {
@@ -130,35 +130,35 @@
      "tp": 6.08192,
      "protect_stage": "initial",
      "peak_price": 5.877,
-     "unrealized": -487.09644322845077,
+     "unrealized": -324.64774281805296,
      "backfill": false
     },
     {
-     "id": "B-00140",
+     "id": "B-00143",
      "symbol": "BTW",
      "side": "long",
-     "entry_time": "2026-12-12T12:00:00Z",
-     "entry_price": 4.292171,
+     "entry_time": "2026-12-12T13:00:00Z",
+     "entry_price": 4.346965,
      "notional": 50000.0,
-     "sl": 4.20632758,
-     "tp": 4.46385784,
+     "sl": 4.2600257,
+     "tp": 4.5208436,
      "protect_stage": "initial",
-     "peak_price": 4.292171,
-     "unrealized": -55.849887504475305,
+     "peak_price": 4.346965,
+     "unrealized": -87.25536379980412,
      "backfill": false
     },
     {
-     "id": "B-00141",
+     "id": "B-00144",
      "symbol": "AT",
      "side": "long",
-     "entry_time": "2026-12-12T12:00:00Z",
-     "entry_price": 0.15783,
+     "entry_time": "2026-12-12T13:00:00Z",
+     "entry_price": 0.15305,
      "notional": 50000.0,
-     "sl": 0.1546734,
-     "tp": 0.16414320000000002,
+     "sl": 0.14998899999999998,
+     "tp": 0.159172,
      "protect_stage": "initial",
-     "peak_price": 0.15783,
-     "unrealized": -48.835931065067555,
+     "peak_price": 0.15305,
+     "unrealized": -49.033812479579304,
      "backfill": true
     }
    ]
@@ -176,7 +176,7 @@
    "tp": 4.51828,
    "protect_stage": "initial",
    "peak_price": 4.3584,
-   "unrealized": 1438.785051444356,
+   "unrealized": 1302.981161468524,
    "backfill": false,
    "shadow_pnl": -1085.000000000004,
    "veto_item": "(ii)",
@@ -194,7 +194,7 @@
    "tp": 4.94936,
    "protect_stage": "initial",
    "peak_price": 4.759,
-   "unrealized": -2980.624251103175,
+   "unrealized": -3104.5998762345057,
    "backfill": false,
    "shadow_pnl": -1085.0000000000002,
    "veto_item": "(ii)",
@@ -212,7 +212,7 @@
    "tp": 0.083408,
    "protect_stage": "initial",
    "peak_price": 0.0811,
-   "unrealized": -202.7336284289247,
+   "unrealized": -859.1391895261772,
    "backfill": false,
    "shadow_pnl": -1085.0000000000052,
    "veto_item": "(ii)",
@@ -221,14 +221,14 @@
   }
  ],
  "judgment": {
-  "increment_usdt": 4085.0000000000055,
-  "increment_R": 4.085000000000005,
-  "increment_unrealized": -245.8998774318493,
-  "veto_count": 20,
+  "increment_usdt": 3000.0000000000023,
+  "increment_R": 3.000000000000002,
+  "increment_unrealized": -176.8936065972276,
+  "veto_count": 21,
   "veto_closed_count": 3,
   "veto_hit_rate": 1.0,
   "missed_reviews": 14,
-  "backfill_pnl": 829.9999999999957
+  "backfill_pnl": -255.00000000000728
  },
  "equity_curve": [
   {
@@ -495,6 +495,11 @@
    "t": "2026-12-12T12:00:00Z",
    "A": 81132.00767693776,
    "B": 82643.83732937824
+  },
+  {
+   "t": "2026-12-12T13:00:00Z",
+   "A": 81614.59933874669,
+   "B": 81842.35149590638
   }
  ],
  "identity_check": {
