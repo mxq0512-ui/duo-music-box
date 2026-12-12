@@ -1,16 +1,16 @@
 {
  "version": 1,
  "experiment_start": "2026-12-10T08:00:00Z",
- "latest_cycle": "2026-12-12T09:00:00Z",
- "updated_at": "2026-12-12T10:43:48Z",
- "tape_lag_hours": 0.2302436016845703,
+ "latest_cycle": "2026-12-12T10:00:00Z",
+ "updated_at": "2026-12-12T11:14:55Z",
+ "tape_lag_hours": 0.24878515252007377,
  "ledgers": {
   "A": {
-   "equity": 82410.12974923984,
-   "realized": -17035.66050751802,
-   "unrealized": -554.2097432421389,
+   "equity": 81119.30179364776,
+   "realized": -19208.77091241339,
+   "unrealized": 328.0727060611521,
    "open_count": 5,
-   "closed_count": 60,
+   "closed_count": 62,
    "positions": [
     {
      "id": "A-00092",
@@ -23,21 +23,7 @@
      "tp": 0.210432,
      "protect_stage": "initial",
      "peak_price": 0.2159,
-     "unrealized": 556.8212728102233,
-     "backfill": false
-    },
-    {
-     "id": "A-00097",
-     "symbol": "ETH",
-     "side": "short",
-     "entry_time": "2026-12-11T20:00:00Z",
-     "entry_price": 1441.36,
-     "notional": 50000.0,
-     "sl": 1470.1871999999998,
-     "tp": 1383.7055999999998,
-     "protect_stage": "initial",
-     "peak_price": 1432.6,
-     "unrealized": -790.3931101182228,
+     "unrealized": 602.4417107664226,
      "backfill": false
     },
     {
@@ -51,21 +37,7 @@
      "tp": 40.06080000000001,
      "protect_stage": "initial",
      "peak_price": 38.66,
-     "unrealized": -106.85861370717063,
-     "backfill": false
-    },
-    {
-     "id": "A-00127",
-     "symbol": "AT",
-     "side": "long",
-     "entry_time": "2026-12-12T09:00:00Z",
-     "entry_price": 0.16219,
-     "notional": 50000.0,
-     "sl": 0.1589462,
-     "tp": 0.1686776,
-     "protect_stage": "initial",
-     "peak_price": 0.16219,
-     "unrealized": -162.72936062642623,
+     "unrealized": -28.97699376947299,
      "backfill": false
     },
     {
@@ -78,18 +50,46 @@
      "sl": 5.73104,
      "tp": 6.08192,
      "protect_stage": "initial",
-     "peak_price": 5.848,
-     "unrealized": -51.04993160054246,
+     "peak_price": 5.877,
+     "unrealized": -264.7982216142254,
+     "backfill": false
+    },
+    {
+     "id": "A-00131",
+     "symbol": "BTW",
+     "side": "long",
+     "entry_time": "2026-12-12T10:00:00Z",
+     "entry_price": 3.749221,
+     "notional": 50000.0,
+     "sl": 3.6742365799999996,
+     "tp": 3.89918984,
+     "protect_stage": "initial",
+     "peak_price": 3.749221,
+     "unrealized": -0.4379289724468194,
+     "backfill": false
+    },
+    {
+     "id": "A-00132",
+     "symbol": "BARD",
+     "side": "long",
+     "entry_time": "2026-12-12T10:00:00Z",
+     "entry_price": 0.0802,
+     "notional": 50000.0,
+     "sl": 0.07859599999999999,
+     "tp": 0.083408,
+     "protect_stage": "initial",
+     "peak_price": 0.0802,
+     "unrealized": 19.84413965087461,
      "backfill": false
     }
    ]
   },
   "B": {
-   "equity": 81688.8863542965,
-   "realized": -17865.66050751802,
-   "unrealized": -445.4531381854897,
+   "equity": 80219.02099971788,
+   "realized": -20038.77091241339,
+   "unrealized": 257.79191213127166,
    "open_count": 5,
-   "closed_count": 58,
+   "closed_count": 60,
    "positions": [
     {
      "id": "B-00095",
@@ -102,21 +102,7 @@
      "tp": 0.210432,
      "protect_stage": "initial",
      "peak_price": 0.2159,
-     "unrealized": 556.8212728102233,
-     "backfill": false
-    },
-    {
-     "id": "B-00098",
-     "symbol": "ETH",
-     "side": "short",
-     "entry_time": "2026-12-11T20:00:00Z",
-     "entry_price": 1441.36,
-     "notional": 50000.0,
-     "sl": 1470.1871999999998,
-     "tp": 1383.7055999999998,
-     "protect_stage": "initial",
-     "peak_price": 1432.6,
-     "unrealized": -790.3931101182228,
+     "unrealized": 602.4417107664226,
      "backfill": false
     },
     {
@@ -129,23 +115,9 @@
      "sl": 58.955999999999996,
      "tp": 55.48799999999999,
      "protect_stage": "initial",
-     "peak_price": 57.62,
-     "unrealized": 1.8979913494785094,
+     "peak_price": 57.61,
+     "unrealized": -24.053565743948077,
      "backfill": true
-    },
-    {
-     "id": "B-00129",
-     "symbol": "AT",
-     "side": "long",
-     "entry_time": "2026-12-12T09:00:00Z",
-     "entry_price": 0.16219,
-     "notional": 50000.0,
-     "sl": 0.1589462,
-     "tp": 0.1686776,
-     "protect_stage": "initial",
-     "peak_price": 0.16219,
-     "unrealized": -162.72936062642623,
-     "backfill": false
     },
     {
      "id": "B-00130",
@@ -157,9 +129,37 @@
      "sl": 5.73104,
      "tp": 6.08192,
      "protect_stage": "initial",
-     "peak_price": 5.848,
-     "unrealized": -51.04993160054246,
+     "peak_price": 5.877,
+     "unrealized": -264.7982216142254,
      "backfill": false
+    },
+    {
+     "id": "B-00134",
+     "symbol": "BTW",
+     "side": "long",
+     "entry_time": "2026-12-12T10:00:00Z",
+     "entry_price": 3.749221,
+     "notional": 50000.0,
+     "sl": 3.6742365799999996,
+     "tp": 3.89918984,
+     "protect_stage": "initial",
+     "peak_price": 3.749221,
+     "unrealized": -0.4379289724468194,
+     "backfill": false
+    },
+    {
+     "id": "B-00135",
+     "symbol": "STRK",
+     "side": "short",
+     "entry_time": "2026-12-12T10:00:00Z",
+     "entry_price": 0.03888,
+     "notional": 50000.0,
+     "sl": 0.0396576,
+     "tp": 0.0373248,
+     "protect_stage": "initial",
+     "peak_price": 0.03888,
+     "unrealized": -55.360082304530685,
+     "backfill": true
     }
    ]
   }
@@ -176,7 +176,7 @@
    "tp": 4.51828,
    "protect_stage": "initial",
    "peak_price": 4.3584,
-   "unrealized": 2891.196145931637,
+   "unrealized": 3513.822455058119,
    "backfill": false,
    "shadow_pnl": -1085.000000000004,
    "veto_item": "(ii)",
@@ -194,19 +194,37 @@
    "tp": 4.94936,
    "protect_stage": "initial",
    "peak_price": 4.759,
-   "unrealized": -1654.7154467325106,
+   "unrealized": -1086.31872473209,
    "backfill": false,
    "shadow_pnl": -1085.0000000000002,
    "veto_item": "(ii)",
    "veto_reason": "12月14日解锁约33.4M枚，约占流通量274.75M的12.2%，在决策后7天内且超过流通量3%阈值",
    "status": "closed"
+  },
+  {
+   "id": "ghost-00133",
+   "symbol": "BARD",
+   "side": "long",
+   "entry_time": "2026-12-12T10:00:00Z",
+   "entry_price": 0.0802,
+   "notional": 50000.0,
+   "sl": 0.07859599999999999,
+   "tp": 0.083408,
+   "protect_stage": "initial",
+   "peak_price": 0.0802,
+   "unrealized": 19.84413965087461,
+   "backfill": false,
+   "shadow_pnl": 19.84413965087461,
+   "veto_item": "(ii)",
+   "veto_reason": "12月18日解锁22.81M枚，约占流通量5.4%，在决策后7天内且超过流通量3%阈值",
+   "status": "open"
   }
  ],
  "judgment": {
   "increment_usdt": 1085.0000000000007,
   "increment_R": 1.0850000000000006,
-  "increment_unrealized": 1.8979913494785094,
-  "veto_count": 18,
+  "increment_unrealized": -99.25778769935337,
+  "veto_count": 20,
   "veto_closed_count": 2,
   "veto_hit_rate": 1.0,
   "missed_reviews": 14,
@@ -462,6 +480,11 @@
    "t": "2026-12-12T09:00:00Z",
    "A": 82410.12974923984,
    "B": 81902.66564652347
+  },
+  {
+   "t": "2026-12-12T10:00:00Z",
+   "A": 81119.30179364776,
+   "B": 80274.81901099485
   }
  ],
  "identity_check": {
