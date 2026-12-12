@@ -1,16 +1,16 @@
 {
  "version": 1,
  "experiment_start": "2026-12-10T08:00:00Z",
- "latest_cycle": "2026-12-12T08:00:00Z",
- "updated_at": "2026-12-12T09:41:49Z",
- "tape_lag_hours": 0.1970583178032769,
+ "latest_cycle": "2026-12-12T09:00:00Z",
+ "updated_at": "2026-12-12T10:16:58Z",
+ "tape_lag_hours": 0.2829124191623264,
  "ledgers": {
   "A": {
-   "equity": 84729.51290333568,
-   "realized": -14865.660507518018,
-   "unrealized": -404.8265891463085,
+   "equity": 82410.12974923984,
+   "realized": -17035.66050751802,
+   "unrealized": -554.2097432421389,
    "open_count": 5,
-   "closed_count": 58,
+   "closed_count": 60,
    "positions": [
     {
      "id": "A-00092",
@@ -23,7 +23,7 @@
      "tp": 0.210432,
      "protect_stage": "initial",
      "peak_price": 0.2159,
-     "unrealized": 374.33952098540055,
+     "unrealized": 556.8212728102233,
      "backfill": false
     },
     {
@@ -37,7 +37,7 @@
      "tp": 1383.7055999999998,
      "protect_stage": "initial",
      "peak_price": 1432.6,
-     "unrealized": -650.2476919020947,
+     "unrealized": -790.3931101182228,
      "backfill": false
     },
     {
@@ -50,46 +50,46 @@
      "sl": 37.7496,
      "tp": 40.06080000000001,
      "protect_stage": "initial",
-     "peak_price": 38.62,
-     "unrealized": -249.64158359294353,
+     "peak_price": 38.66,
+     "unrealized": -106.85861370717063,
      "backfill": false
     },
     {
-     "id": "A-00123",
-     "symbol": "BTW",
-     "side": "long",
-     "entry_time": "2026-12-12T08:00:00Z",
-     "entry_price": 3.447005,
-     "notional": 50000.0,
-     "sl": 3.3780649,
-     "tp": 3.5848852,
-     "protect_stage": "initial",
-     "peak_price": 3.447005,
-     "unrealized": 202.61133578280715,
-     "backfill": false
-    },
-    {
-     "id": "A-00124",
+     "id": "A-00127",
      "symbol": "AT",
      "side": "long",
-     "entry_time": "2026-12-12T08:00:00Z",
-     "entry_price": 0.15233,
+     "entry_time": "2026-12-12T09:00:00Z",
+     "entry_price": 0.16219,
      "notional": 50000.0,
-     "sl": 0.14928339999999998,
-     "tp": 0.1584232,
+     "sl": 0.1589462,
+     "tp": 0.1686776,
      "protect_stage": "initial",
-     "peak_price": 0.15233,
-     "unrealized": -81.88817041947786,
+     "peak_price": 0.16219,
+     "unrealized": -162.72936062642623,
+     "backfill": false
+    },
+    {
+     "id": "A-00128",
+     "symbol": "AVAX",
+     "side": "long",
+     "entry_time": "2026-12-12T09:00:00Z",
+     "entry_price": 5.848,
+     "notional": 50000.0,
+     "sl": 5.73104,
+     "tp": 6.08192,
+     "protect_stage": "initial",
+     "peak_price": 5.848,
+     "unrealized": -51.04993160054246,
      "backfill": false
     }
    ]
   },
   "B": {
-   "equity": 84090.49884506011,
-   "realized": -15695.660507518018,
-   "unrealized": -213.8406474218797,
+   "equity": 81688.8863542965,
+   "realized": -17865.66050751802,
+   "unrealized": -445.4531381854897,
    "open_count": 5,
-   "closed_count": 56,
+   "closed_count": 58,
    "positions": [
     {
      "id": "B-00095",
@@ -102,7 +102,7 @@
      "tp": 0.210432,
      "protect_stage": "initial",
      "peak_price": 0.2159,
-     "unrealized": 374.33952098540055,
+     "unrealized": 556.8212728102233,
      "backfill": false
     },
     {
@@ -116,7 +116,7 @@
      "tp": 1383.7055999999998,
      "protect_stage": "initial",
      "peak_price": 1432.6,
-     "unrealized": -650.2476919020947,
+     "unrealized": -790.3931101182228,
      "backfill": false
     },
     {
@@ -129,36 +129,36 @@
      "sl": 58.955999999999996,
      "tp": 55.48799999999999,
      "protect_stage": "initial",
-     "peak_price": 57.77,
-     "unrealized": -58.65564186851481,
+     "peak_price": 57.62,
+     "unrealized": 1.8979913494785094,
      "backfill": true
     },
     {
-     "id": "B-00125",
-     "symbol": "BTW",
+     "id": "B-00129",
+     "symbol": "AT",
      "side": "long",
-     "entry_time": "2026-12-12T08:00:00Z",
-     "entry_price": 3.447005,
+     "entry_time": "2026-12-12T09:00:00Z",
+     "entry_price": 0.16219,
      "notional": 50000.0,
-     "sl": 3.3780649,
-     "tp": 3.5848852,
+     "sl": 0.1589462,
+     "tp": 0.1686776,
      "protect_stage": "initial",
-     "peak_price": 3.447005,
-     "unrealized": 202.61133578280715,
+     "peak_price": 0.16219,
+     "unrealized": -162.72936062642623,
      "backfill": false
     },
     {
-     "id": "B-00126",
-     "symbol": "AT",
+     "id": "B-00130",
+     "symbol": "AVAX",
      "side": "long",
-     "entry_time": "2026-12-12T08:00:00Z",
-     "entry_price": 0.15233,
+     "entry_time": "2026-12-12T09:00:00Z",
+     "entry_price": 5.848,
      "notional": 50000.0,
-     "sl": 0.14928339999999998,
-     "tp": 0.1584232,
+     "sl": 5.73104,
+     "tp": 6.08192,
      "protect_stage": "initial",
-     "peak_price": 0.15233,
-     "unrealized": -81.88817041947786,
+     "peak_price": 5.848,
+     "unrealized": -51.04993160054246,
      "backfill": false
     }
    ]
@@ -176,7 +176,7 @@
    "tp": 4.51828,
    "protect_stage": "initial",
    "peak_price": 4.3584,
-   "unrealized": 4261.894730348721,
+   "unrealized": 2891.196145931637,
    "backfill": false,
    "shadow_pnl": -1085.000000000004,
    "veto_item": "(ii)",
@@ -194,7 +194,7 @@
    "tp": 4.94936,
    "protect_stage": "initial",
    "peak_price": 4.759,
-   "unrealized": -403.4021456188268,
+   "unrealized": -1654.7154467325106,
    "backfill": false,
    "shadow_pnl": -1085.0000000000002,
    "veto_item": "(ii)",
@@ -205,7 +205,7 @@
  "judgment": {
   "increment_usdt": 1085.0000000000007,
   "increment_R": 1.0850000000000006,
-  "increment_unrealized": -58.65564186851481,
+  "increment_unrealized": 1.8979913494785094,
   "veto_count": 18,
   "veto_closed_count": 2,
   "veto_hit_rate": 1.0,
@@ -457,10 +457,15 @@
    "t": "2026-12-12T08:00:00Z",
    "A": 84729.51290333568,
    "B": 83969.77567969677
+  },
+  {
+   "t": "2026-12-12T09:00:00Z",
+   "A": 82410.12974923984,
+   "B": 81902.66564652347
   }
  ],
  "identity_check": {
   "ok": true,
-  "max_abs_diff": 1.8189894035458565e-12
+  "max_abs_diff": 3.637978807091713e-12
  }
 }
