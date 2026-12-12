@@ -1,16 +1,16 @@
 {
  "version": 1,
  "experiment_start": "2026-12-10T08:00:00Z",
- "latest_cycle": "2026-12-12T10:00:00Z",
- "updated_at": "2026-12-12T11:44:03Z",
- "tape_lag_hours": 0.23435516276041668,
+ "latest_cycle": "2026-12-12T11:00:00Z",
+ "updated_at": "2026-12-12T12:31:57Z",
+ "tape_lag_hours": 0.2825521421983507,
  "ledgers": {
   "A": {
-   "equity": 81119.30179364776,
-   "realized": -19208.77091241339,
-   "unrealized": 328.0727060611521,
+   "equity": 82319.44626935499,
+   "realized": -18378.770912413394,
+   "unrealized": 698.2171817683815,
    "open_count": 5,
-   "closed_count": 62,
+   "closed_count": 64,
    "positions": [
     {
      "id": "A-00092",
@@ -22,8 +22,8 @@
      "sl": 0.223584,
      "tp": 0.210432,
      "protect_stage": "initial",
-     "peak_price": 0.2159,
-     "unrealized": 602.4417107664226,
+     "peak_price": 0.2157,
+     "unrealized": 670.8723677007343,
      "backfill": false
     },
     {
@@ -36,8 +36,8 @@
      "sl": 37.7496,
      "tp": 40.06080000000001,
      "protect_stage": "initial",
-     "peak_price": 38.66,
-     "unrealized": -28.97699376947299,
+     "peak_price": 38.95,
+     "unrealized": 308.5100259605348,
      "backfill": false
     },
     {
@@ -51,45 +51,45 @@
      "tp": 6.08192,
      "protect_stage": "initial",
      "peak_price": 5.877,
-     "unrealized": -264.7982216142254,
+     "unrealized": -196.39876880984775,
      "backfill": false
     },
     {
-     "id": "A-00131",
+     "id": "A-00136",
      "symbol": "BTW",
      "side": "long",
-     "entry_time": "2026-12-12T10:00:00Z",
-     "entry_price": 3.749221,
+     "entry_time": "2026-12-12T11:00:00Z",
+     "entry_price": 4.067531,
      "notional": 50000.0,
-     "sl": 3.6742365799999996,
-     "tp": 3.89918984,
+     "sl": 3.9861803799999995,
+     "tp": 4.23023224,
      "protect_stage": "initial",
-     "peak_price": 3.749221,
-     "unrealized": -0.4379289724468194,
+     "peak_price": 4.067531,
+     "unrealized": -42.26644308303992,
      "backfill": false
     },
     {
-     "id": "A-00132",
-     "symbol": "BARD",
+     "id": "A-00137",
+     "symbol": "XLM",
      "side": "long",
-     "entry_time": "2026-12-12T10:00:00Z",
-     "entry_price": 0.0802,
+     "entry_time": "2026-12-12T11:00:00Z",
+     "entry_price": 0.1231,
      "notional": 50000.0,
-     "sl": 0.07859599999999999,
-     "tp": 0.083408,
+     "sl": 0.120638,
+     "tp": 0.128024,
      "protect_stage": "initial",
-     "peak_price": 0.0802,
-     "unrealized": 19.84413965087461,
+     "peak_price": 0.1231,
+     "unrealized": -42.5,
      "backfill": false
     }
    ]
   },
   "B": {
-   "equity": 80219.02099971788,
-   "realized": -20038.77091241339,
-   "unrealized": 257.79191213127166,
+   "equity": 83054.88907120284,
+   "realized": -18123.77091241339,
+   "unrealized": 1178.659983616234,
    "open_count": 5,
-   "closed_count": 60,
+   "closed_count": 61,
    "positions": [
     {
      "id": "B-00095",
@@ -101,8 +101,8 @@
      "sl": 0.223584,
      "tp": 0.210432,
      "protect_stage": "initial",
-     "peak_price": 0.2159,
-     "unrealized": 602.4417107664226,
+     "peak_price": 0.2157,
+     "unrealized": 670.8723677007343,
      "backfill": false
     },
     {
@@ -116,7 +116,7 @@
      "tp": 55.48799999999999,
      "protect_stage": "initial",
      "peak_price": 57.61,
-     "unrealized": -24.053565743948077,
+     "unrealized": -188.41342733564161,
      "backfill": true
     },
     {
@@ -130,21 +130,7 @@
      "tp": 6.08192,
      "protect_stage": "initial",
      "peak_price": 5.877,
-     "unrealized": -264.7982216142254,
-     "backfill": false
-    },
-    {
-     "id": "B-00134",
-     "symbol": "BTW",
-     "side": "long",
-     "entry_time": "2026-12-12T10:00:00Z",
-     "entry_price": 3.749221,
-     "notional": 50000.0,
-     "sl": 3.6742365799999996,
-     "tp": 3.89918984,
-     "protect_stage": "initial",
-     "peak_price": 3.749221,
-     "unrealized": -0.4379289724468194,
+     "unrealized": -196.39876880984775,
      "backfill": false
     },
     {
@@ -154,12 +140,26 @@
      "entry_time": "2026-12-12T10:00:00Z",
      "entry_price": 0.03888,
      "notional": 50000.0,
-     "sl": 0.0396576,
+     "sl": 0.03888,
      "tp": 0.0373248,
-     "protect_stage": "initial",
-     "peak_price": 0.03888,
-     "unrealized": -55.360082304530685,
+     "protect_stage": "breakeven",
+     "peak_price": 0.0379,
+     "unrealized": 934.8662551440289,
      "backfill": true
+    },
+    {
+     "id": "B-00138",
+     "symbol": "BTW",
+     "side": "long",
+     "entry_time": "2026-12-12T11:00:00Z",
+     "entry_price": 4.067531,
+     "notional": 50000.0,
+     "sl": 3.9861803799999995,
+     "tp": 4.23023224,
+     "protect_stage": "initial",
+     "peak_price": 4.067531,
+     "unrealized": -42.26644308303992,
+     "backfill": false
     }
    ]
   }
@@ -176,7 +176,7 @@
    "tp": 4.51828,
    "protect_stage": "initial",
    "peak_price": 4.3584,
-   "unrealized": 3513.822455058119,
+   "unrealized": 2711.658799861893,
    "backfill": false,
    "shadow_pnl": -1085.000000000004,
    "veto_item": "(ii)",
@@ -194,7 +194,7 @@
    "tp": 4.94936,
    "protect_stage": "initial",
    "peak_price": 4.759,
-   "unrealized": -1086.31872473209,
+   "unrealized": -1818.6154257196936,
    "backfill": false,
    "shadow_pnl": -1085.0000000000002,
    "veto_item": "(ii)",
@@ -211,21 +211,21 @@
    "sl": 0.07859599999999999,
    "tp": 0.083408,
    "protect_stage": "initial",
-   "peak_price": 0.0802,
-   "unrealized": 19.84413965087461,
+   "peak_price": 0.0811,
+   "unrealized": -446.78694513715595,
    "backfill": false,
-   "shadow_pnl": 19.84413965087461,
+   "shadow_pnl": -1085.0000000000052,
    "veto_item": "(ii)",
    "veto_reason": "12月18日解锁22.81M枚，约占流通量5.4%，在决策后7天内且超过流通量3%阈值",
-   "status": "open"
+   "status": "closed"
   }
  ],
  "judgment": {
-  "increment_usdt": 1085.0000000000007,
-  "increment_R": 1.0850000000000006,
-  "increment_unrealized": -99.25778769935337,
+  "increment_usdt": 2170.0000000000055,
+  "increment_R": 2.1700000000000053,
+  "increment_unrealized": 746.4528278083873,
   "veto_count": 20,
-  "veto_closed_count": 2,
+  "veto_closed_count": 3,
   "veto_hit_rate": 1.0,
   "missed_reviews": 14,
   "backfill_pnl": -1085.0000000000039
@@ -485,6 +485,11 @@
    "t": "2026-12-12T10:00:00Z",
    "A": 81119.30179364776,
    "B": 80274.81901099485
+  },
+  {
+   "t": "2026-12-12T11:00:00Z",
+   "A": 82319.44626935499,
+   "B": 83097.15551428587
   }
  ],
  "identity_check": {
