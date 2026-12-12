@@ -1,16 +1,16 @@
 {
  "version": 1,
  "experiment_start": "2026-12-10T08:00:00Z",
- "latest_cycle": "2026-12-12T07:00:00Z",
- "updated_at": "2026-12-12T08:41:45Z",
- "tape_lag_hours": 0.1959577158610026,
+ "latest_cycle": "2026-12-12T08:00:00Z",
+ "updated_at": "2026-12-12T09:12:02Z",
+ "tape_lag_hours": 0.20061654439290363,
  "ledgers": {
   "A": {
-   "equity": 86159.29787806925,
-   "realized": -12695.660507518016,
-   "unrealized": -1145.0416144127407,
+   "equity": 84729.51290333568,
+   "realized": -14865.660507518018,
+   "unrealized": -404.8265891463085,
    "open_count": 5,
-   "closed_count": 56,
+   "closed_count": 58,
    "positions": [
     {
      "id": "A-00092",
@@ -23,7 +23,7 @@
      "tp": 0.210432,
      "protect_stage": "initial",
      "peak_price": 0.2159,
-     "unrealized": 283.89703467153566,
+     "unrealized": 374.33952098540055,
      "backfill": false
     },
     {
@@ -37,35 +37,7 @@
      "tp": 1383.7055999999998,
      "protect_stage": "initial",
      "peak_price": 1432.6,
-     "unrealized": -732.7848212799065,
-     "backfill": false
-    },
-    {
-     "id": "A-00112",
-     "symbol": "AVAX",
-     "side": "long",
-     "entry_time": "2026-12-12T05:00:00Z",
-     "entry_price": 5.97,
-     "notional": 50000.0,
-     "sl": 5.8506,
-     "tp": 6.2088,
-     "protect_stage": "initial",
-     "peak_price": 5.979,
-     "unrealized": -561.7629815745343,
-     "backfill": false
-    },
-    {
-     "id": "A-00120",
-     "symbol": "AT",
-     "side": "long",
-     "entry_time": "2026-12-12T07:00:00Z",
-     "entry_price": 0.15185,
-     "notional": 50000.0,
-     "sl": 0.148813,
-     "tp": 0.157924,
-     "protect_stage": "initial",
-     "peak_price": 0.15185,
-     "unrealized": -91.89084622983577,
+     "unrealized": -650.2476919020947,
      "backfill": false
     },
     {
@@ -78,18 +50,46 @@
      "sl": 37.7496,
      "tp": 40.06080000000001,
      "protect_stage": "initial",
-     "peak_price": 38.52,
-     "unrealized": -42.5,
+     "peak_price": 38.62,
+     "unrealized": -249.64158359294353,
+     "backfill": false
+    },
+    {
+     "id": "A-00123",
+     "symbol": "BTW",
+     "side": "long",
+     "entry_time": "2026-12-12T08:00:00Z",
+     "entry_price": 3.447005,
+     "notional": 50000.0,
+     "sl": 3.3780649,
+     "tp": 3.5848852,
+     "protect_stage": "initial",
+     "peak_price": 3.447005,
+     "unrealized": 202.61133578280715,
+     "backfill": false
+    },
+    {
+     "id": "A-00124",
+     "symbol": "AT",
+     "side": "long",
+     "entry_time": "2026-12-12T08:00:00Z",
+     "entry_price": 0.15233,
+     "notional": 50000.0,
+     "sl": 0.14928339999999998,
+     "tp": 0.1584232,
+     "protect_stage": "initial",
+     "peak_price": 0.15233,
+     "unrealized": -81.88817041947786,
      "backfill": false
     }
    ]
   },
   "B": {
-   "equity": 85260.0937258201,
-   "realized": -13525.660507518016,
-   "unrealized": -1214.2457666618805,
+   "equity": 84090.49884506011,
+   "realized": -15695.660507518018,
+   "unrealized": -213.8406474218797,
    "open_count": 5,
-   "closed_count": 54,
+   "closed_count": 56,
    "positions": [
     {
      "id": "B-00095",
@@ -102,7 +102,7 @@
      "tp": 0.210432,
      "protect_stage": "initial",
      "peak_price": 0.2159,
-     "unrealized": 283.89703467153566,
+     "unrealized": 374.33952098540055,
      "backfill": false
     },
     {
@@ -116,21 +116,7 @@
      "tp": 1383.7055999999998,
      "protect_stage": "initial",
      "peak_price": 1432.6,
-     "unrealized": -732.7848212799065,
-     "backfill": false
-    },
-    {
-     "id": "B-00114",
-     "symbol": "AVAX",
-     "side": "long",
-     "entry_time": "2026-12-12T05:00:00Z",
-     "entry_price": 5.97,
-     "notional": 50000.0,
-     "sl": 5.8506,
-     "tp": 6.2088,
-     "protect_stage": "initial",
-     "peak_price": 5.979,
-     "unrealized": -561.7629815745343,
+     "unrealized": -650.2476919020947,
      "backfill": false
     },
     {
@@ -144,21 +130,35 @@
      "tp": 55.48799999999999,
      "protect_stage": "initial",
      "peak_price": 57.77,
-     "unrealized": -111.70415224913963,
+     "unrealized": -58.65564186851481,
      "backfill": true
     },
     {
-     "id": "B-00122",
+     "id": "B-00125",
+     "symbol": "BTW",
+     "side": "long",
+     "entry_time": "2026-12-12T08:00:00Z",
+     "entry_price": 3.447005,
+     "notional": 50000.0,
+     "sl": 3.3780649,
+     "tp": 3.5848852,
+     "protect_stage": "initial",
+     "peak_price": 3.447005,
+     "unrealized": 202.61133578280715,
+     "backfill": false
+    },
+    {
+     "id": "B-00126",
      "symbol": "AT",
      "side": "long",
-     "entry_time": "2026-12-12T07:00:00Z",
-     "entry_price": 0.15185,
+     "entry_time": "2026-12-12T08:00:00Z",
+     "entry_price": 0.15233,
      "notional": 50000.0,
-     "sl": 0.148813,
-     "tp": 0.157924,
+     "sl": 0.14928339999999998,
+     "tp": 0.1584232,
      "protect_stage": "initial",
-     "peak_price": 0.15185,
-     "unrealized": -91.89084622983577,
+     "peak_price": 0.15233,
+     "unrealized": -81.88817041947786,
      "backfill": false
     }
    ]
@@ -176,7 +176,7 @@
    "tp": 4.51828,
    "protect_stage": "initial",
    "peak_price": 4.3584,
-   "unrealized": 5644.685226608358,
+   "unrealized": 4261.894730348721,
    "backfill": false,
    "shadow_pnl": -1085.000000000004,
    "veto_item": "(ii)",
@@ -194,7 +194,7 @@
    "tp": 4.94936,
    "protect_stage": "initial",
    "peak_price": 4.759,
-   "unrealized": 858.9498844295007,
+   "unrealized": -403.4021456188268,
    "backfill": false,
    "shadow_pnl": -1085.0000000000002,
    "veto_item": "(ii)",
@@ -205,7 +205,7 @@
  "judgment": {
   "increment_usdt": 1085.0000000000007,
   "increment_R": 1.0850000000000006,
-  "increment_unrealized": -111.70415224913963,
+  "increment_unrealized": -58.65564186851481,
   "veto_count": 18,
   "veto_closed_count": 2,
   "veto_hit_rate": 1.0,
@@ -452,6 +452,11 @@
    "t": "2026-12-12T07:00:00Z",
    "A": 86159.29787806925,
    "B": 85351.98457204994
+  },
+  {
+   "t": "2026-12-12T08:00:00Z",
+   "A": 84729.51290333568,
+   "B": 83969.77567969677
   }
  ],
  "identity_check": {
