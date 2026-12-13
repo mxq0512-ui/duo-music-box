@@ -1,0 +1,27 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>居酒屋 凛 | サンプル</title><style>
+*{box-sizing:border-box;margin:0;font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif}
+body{background:#faf7f2;color:#222;padding-bottom:72px}
+.hero{background:#334155;color:#fff;text-align:center;padding:44px 20px}
+.hero h1{font-size:30px;line-height:1.35}.cat{margin-top:10px;opacity:.92}
+.score{margin-top:14px;background:#fff;color:#334155;display:inline-block;padding:6px 14px;border-radius:999px;font-weight:700}
+.wrap{max-width:720px;margin:auto;padding:20px}h2{color:#334155;margin:20px 0 10px}
+.card{background:#fff;border-radius:14px;padding:18px;line-height:1.9;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.bottom{position:fixed;bottom:0;left:0;right:0;display:grid;grid-template-columns:1fr 1fr}
+.bottom a{text-align:center;padding:16px;color:#fff;text-decoration:none;font-weight:800}
+.call{background:#b91c1c}.map{background:#334155}
+footer{text-align:center;color:#999;font-size:12px;padding:22px;line-height:1.8}
+</style></head><body>
+<div class="hero"><h1>居酒屋 凛</h1><div class="cat">居酒屋</div><div class="score">Google 4.0</div></div>
+<div class="wrap">
+<h2>ご案内</h2><div class="card">居酒屋のお店です。スマートフォン対応・オンライン予約付きの新しいホームページのサンプルです。</div>
+<h2>メニュー</h2><div class="card">メニュー・価格は店舗確認後に掲載いたします。<br><span style="color:#666;font-size:14px">オンライン予約機能を追加できます</span></div>
+<h2>店舗情報</h2><div class="card"><b>住所</b>：〒540-0023 大阪市中央区北新町4-1 谷町プラザビル105<br><b>電話</b>：06-7174-4829<br><b>営業時間</b>：店舗確認後に掲載</div>
+</div>
+<footer>※ これは大覚株式会社が作成したサンプルページです。正式公開前に店舗と内容を確認します。</footer>
+<div class="bottom"><a class="call" href="tel:0671744829">📞 電話する</a><a class="map" href="https://www.google.com/maps/search/?api=1&query=%E5%B1%85%E9%85%92%E5%B1%8B%20%E5%87%9B%20%E3%80%92540-0023%20%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%97%E6%96%B0%E7%94%BA4-1%20%E8%B0%B7%E7%94%BA%E3%83%97%E3%83%A9%E3%82%B6%E3%83%93%E3%83%AB105">📍 地図で見る</a></div>
+<script>
+// 打开追踪：托管时把 TRACK_ENDPOINT 换成追踪服务地址即可记录打开时间/次数；占位时不发送任何数据
+const TRACK_ENDPOINT="";const SHOP="rin";
+if(TRACK_ENDPOINT){navigator.sendBeacon&&navigator.sendBeacon(TRACK_ENDPOINT,JSON.stringify({shop:SHOP,event:"open",ts:Date.now()}));}
+</script></body></html>
