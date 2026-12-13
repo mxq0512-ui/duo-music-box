@@ -1,16 +1,16 @@
 {
  "version": 1,
  "experiment_start": "2026-12-10T08:00:00Z",
- "latest_cycle": "2026-12-13T04:00:00Z",
- "updated_at": "2026-12-13T05:45:42Z",
- "tape_lag_hours": 0.2617097330729167,
+ "latest_cycle": "2026-12-13T05:00:00Z",
+ "updated_at": "2026-12-13T06:14:09Z",
+ "tape_lag_hours": 0.2358712186686198,
  "ledgers": {
   "A": {
-   "equity": 77538.41627322632,
-   "realized": -24256.564835283323,
-   "unrealized": 1794.9811085096508,
+   "equity": 79028.97763221199,
+   "realized": -22341.56483528332,
+   "unrealized": 1370.542467495317,
    "open_count": 5,
-   "closed_count": 80,
+   "closed_count": 81,
    "positions": [
     {
      "id": "A-00092",
@@ -23,7 +23,7 @@
      "tp": 0.210432,
      "protect_stage": "trailing",
      "peak_price": 0.2126,
-     "unrealized": 1220.6610857664218,
+     "unrealized": 1015.3691149635058,
      "backfill": false
     },
     {
@@ -37,7 +37,7 @@
      "tp": 0.128024,
      "protect_stage": "initial",
      "peak_price": 0.12537,
-     "unrealized": 203.3593529650695,
+     "unrealized": 288.6558598700255,
      "backfill": false
     },
     {
@@ -51,7 +51,7 @@
      "tp": 2.389824,
      "protect_stage": "initial",
      "peak_price": 2.4624,
-     "unrealized": 294.785138989309,
+     "unrealized": -32.602986663453926,
      "backfill": false
     },
     {
@@ -65,29 +65,29 @@
      "tp": 4.66656,
      "protect_stage": "initial",
      "peak_price": 4.812,
-     "unrealized": 182.76427689775105,
+     "unrealized": 141.62047932523961,
      "backfill": false
     },
     {
-     "id": "A-00166",
-     "symbol": "BTW",
+     "id": "A-00169",
+     "symbol": "LTC",
      "side": "long",
-     "entry_time": "2026-12-13T04:00:00Z",
-     "entry_price": 4.31433,
+     "entry_time": "2026-12-13T05:00:00Z",
+     "entry_price": 40.04,
      "notional": 50000.0,
-     "sl": 4.2280434,
-     "tp": 4.4869032,
+     "sl": 39.2392,
+     "tp": 41.641600000000004,
      "protect_stage": "initial",
-     "peak_price": 4.31433,
-     "unrealized": -106.58874610890054,
+     "peak_price": 40.04,
+     "unrealized": -42.5,
      "backfill": false
     }
    ]
   },
   "B": {
-   "equity": 83083.00404179204,
+   "equity": 82428.50462005616,
    "realized": -18860.871861226064,
-   "unrealized": 1943.875903018109,
+   "unrealized": 1289.3764812822408,
    "open_count": 5,
    "closed_count": 72,
    "positions": [
@@ -102,7 +102,7 @@
      "tp": 0.210432,
      "protect_stage": "trailing",
      "peak_price": 0.2126,
-     "unrealized": 1220.6610857664218,
+     "unrealized": 1015.3691149635058,
      "backfill": false
     },
     {
@@ -116,7 +116,7 @@
      "tp": 55.48799999999999,
      "protect_stage": "initial",
      "peak_price": 56.79,
-     "unrealized": 197.68685813148446,
+     "unrealized": -44.527674740488855,
      "backfill": true
     },
     {
@@ -129,8 +129,8 @@
      "sl": 0.12150040000000001,
      "tp": 0.1289392,
      "protect_stage": "initial",
-     "peak_price": 0.1244,
-     "unrealized": -153.28168777222322,
+     "peak_price": 0.12453,
+     "unrealized": -68.59060856589888,
      "backfill": true
     },
     {
@@ -144,7 +144,7 @@
      "tp": 2.4108479999999997,
      "protect_stage": "initial",
      "peak_price": 2.4624,
-     "unrealized": 723.1345976187582,
+     "unrealized": 398.6014872775054,
      "backfill": true
     },
     {
@@ -157,8 +157,8 @@
      "sl": 0.2685004,
      "tp": 0.2849392,
      "protect_stage": "initial",
-     "peak_price": 0.27398,
-     "unrealized": -44.32495072633221,
+     "peak_price": 0.27441,
+     "unrealized": -11.47583765238275,
      "backfill": true
     }
    ]
@@ -176,7 +176,7 @@
    "tp": 4.51828,
    "protect_stage": "initial",
    "peak_price": 4.3584,
-   "unrealized": 2205.769974910807,
+   "unrealized": 3423.401462999198,
    "backfill": false,
    "shadow_pnl": -1085.000000000004,
    "veto_item": "(ii)",
@@ -194,7 +194,7 @@
    "tp": 4.94936,
    "protect_stage": "initial",
    "peak_price": 4.759,
-   "unrealized": -2280.442280100865,
+   "unrealized": -1168.8642174826643,
    "backfill": false,
    "shadow_pnl": -1085.0000000000002,
    "veto_item": "(ii)",
@@ -212,7 +212,7 @@
    "tp": 0.083408,
    "protect_stage": "initial",
    "peak_price": 0.0811,
-   "unrealized": -1842.2417269326666,
+   "unrealized": -1554.0380922693198,
    "backfill": false,
    "shadow_pnl": -1085.0000000000052,
    "veto_item": "(ii)",
@@ -230,7 +230,7 @@
    "tp": 4.64663472,
    "protect_stage": "initial",
    "peak_price": 4.467918,
-   "unrealized": -1574.1009581923875,
+   "unrealized": -928.437698571232,
    "backfill": false,
    "shadow_pnl": -1085.0000000000032,
    "veto_item": "(i)",
@@ -248,7 +248,7 @@
    "tp": 4.7388588,
    "protect_stage": "initial",
    "peak_price": 4.556595,
-   "unrealized": -2622.77886564529,
+   "unrealized": -1989.6810152548046,
    "backfill": false,
    "shadow_pnl": -1084.9999999999968,
    "veto_item": "(i)",
@@ -265,22 +265,22 @@
    "sl": 4.2280434,
    "tp": 4.4869032,
    "protect_stage": "initial",
-   "peak_price": 4.31433,
-   "unrealized": -106.58874610890054,
+   "peak_price": 4.377509,
+   "unrealized": 562.0598040947309,
    "backfill": false,
-   "shadow_pnl": -106.58874610890054,
+   "shadow_pnl": 1915.0000000000048,
    "veto_item": "(i)",
    "veto_reason": "决策前24小时内ZachXBT公开指控BTW团队控制99%供应并操纵拉盘出货，属团队暴雷类硬消息（指控未经独立证实）",
-   "status": "open"
+   "status": "closed"
   }
  ],
  "judgment": {
-  "increment_usdt": 7085.000000000007,
-  "increment_R": 7.085000000000007,
-  "increment_unrealized": 829.8035633605878,
-  "veto_count": 30,
-  "veto_closed_count": 5,
-  "veto_hit_rate": 1.0,
+  "increment_usdt": 5170.000000000003,
+  "increment_R": 5.170000000000003,
+  "increment_unrealized": 274.00736631873485,
+  "veto_count": 31,
+  "veto_closed_count": 6,
+  "veto_hit_rate": 0.8333333333333334,
   "missed_reviews": 22,
   "backfill_pnl": 1659.9999999999982
  },
@@ -629,6 +629,11 @@
    "t": "2026-12-13T04:00:00Z",
    "A": 77538.41627322632,
    "B": 83127.32899251836
+  },
+  {
+   "t": "2026-12-13T05:00:00Z",
+   "A": 79028.97763221199,
+   "B": 82428.50462005616
   }
  ],
  "identity_check": {
