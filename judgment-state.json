@@ -19,25 +19,167 @@
   "half_spread_rate": 5e-05
  },
  "experiment_start": "2026-12-13T08:00:00Z",
- "latest_cycle": null,
- "updated_at": "2026-12-13T07:38:08Z",
- "tape_lag_hours": 0.1356820255533854,
+ "latest_cycle": "2026-12-13T08:00:00Z",
+ "updated_at": "2026-12-13T09:23:58Z",
+ "tape_lag_hours": 0.14968385030110676,
  "ledgers": {
   "A": {
-   "equity": 100000.0,
+   "equity": 99903.07986476376,
    "realized": 0.0,
-   "unrealized": 0.0,
-   "open_count": 0,
+   "unrealized": -96.92013523624917,
+   "open_count": 5,
    "closed_count": 0,
-   "positions": []
+   "positions": [
+    {
+     "id": "A-00001",
+     "symbol": "ETC",
+     "side": "long",
+     "entry_time": "2026-12-13T08:00:00Z",
+     "entry_price": 5.072,
+     "notional": 25000.0,
+     "sl": 4.86912,
+     "tp": 5.477760000000001,
+     "protect_stage": "initial",
+     "peak_price": 5.072,
+     "unrealized": -21.25,
+     "backfill": false
+    },
+    {
+     "id": "A-00002",
+     "symbol": "LTC",
+     "side": "long",
+     "entry_time": "2026-12-13T08:00:00Z",
+     "entry_price": 40.13,
+     "notional": 25000.0,
+     "sl": 38.5248,
+     "tp": 43.3404,
+     "protect_stage": "initial",
+     "peak_price": 40.13,
+     "unrealized": -27.479753301772437,
+     "backfill": false
+    },
+    {
+     "id": "A-00003",
+     "symbol": "XLM",
+     "side": "long",
+     "entry_time": "2026-12-13T08:00:00Z",
+     "entry_price": 0.12576,
+     "notional": 25000.0,
+     "sl": 0.1207296,
+     "tp": 0.13582080000000002,
+     "protect_stage": "initial",
+     "peak_price": 0.12576,
+     "unrealized": -9.322519083974091,
+     "backfill": false
+    },
+    {
+     "id": "A-00004",
+     "symbol": "TRX",
+     "side": "long",
+     "entry_time": "2026-12-13T08:00:00Z",
+     "entry_price": 0.27532,
+     "notional": 25000.0,
+     "sl": 0.2643072,
+     "tp": 0.29734560000000004,
+     "protect_stage": "initial",
+     "peak_price": 0.27532,
+     "unrealized": -17.617862850502643,
+     "backfill": false
+    },
+    {
+     "id": "A-00005",
+     "symbol": "HBAR",
+     "side": "long",
+     "entry_time": "2026-12-13T08:00:00Z",
+     "entry_price": 0.04789,
+     "notional": 25000.0,
+     "sl": 0.0459744,
+     "tp": 0.05172120000000001,
+     "protect_stage": "initial",
+     "peak_price": 0.04789,
+     "unrealized": -21.25,
+     "backfill": false
+    }
+   ]
   },
   "B": {
-   "equity": 100000.0,
+   "equity": 99903.07986476376,
    "realized": 0.0,
-   "unrealized": 0.0,
-   "open_count": 0,
+   "unrealized": -96.92013523624917,
+   "open_count": 5,
    "closed_count": 0,
-   "positions": []
+   "positions": [
+    {
+     "id": "B-00006",
+     "symbol": "ETC",
+     "side": "long",
+     "entry_time": "2026-12-13T08:00:00Z",
+     "entry_price": 5.072,
+     "notional": 25000.0,
+     "sl": 4.86912,
+     "tp": 5.477760000000001,
+     "protect_stage": "initial",
+     "peak_price": 5.072,
+     "unrealized": -21.25,
+     "backfill": false
+    },
+    {
+     "id": "B-00007",
+     "symbol": "LTC",
+     "side": "long",
+     "entry_time": "2026-12-13T08:00:00Z",
+     "entry_price": 40.13,
+     "notional": 25000.0,
+     "sl": 38.5248,
+     "tp": 43.3404,
+     "protect_stage": "initial",
+     "peak_price": 40.13,
+     "unrealized": -27.479753301772437,
+     "backfill": false
+    },
+    {
+     "id": "B-00008",
+     "symbol": "XLM",
+     "side": "long",
+     "entry_time": "2026-12-13T08:00:00Z",
+     "entry_price": 0.12576,
+     "notional": 25000.0,
+     "sl": 0.1207296,
+     "tp": 0.13582080000000002,
+     "protect_stage": "initial",
+     "peak_price": 0.12576,
+     "unrealized": -9.322519083974091,
+     "backfill": false
+    },
+    {
+     "id": "B-00009",
+     "symbol": "TRX",
+     "side": "long",
+     "entry_time": "2026-12-13T08:00:00Z",
+     "entry_price": 0.27532,
+     "notional": 25000.0,
+     "sl": 0.2643072,
+     "tp": 0.29734560000000004,
+     "protect_stage": "initial",
+     "peak_price": 0.27532,
+     "unrealized": -17.617862850502643,
+     "backfill": false
+    },
+    {
+     "id": "B-00010",
+     "symbol": "HBAR",
+     "side": "long",
+     "entry_time": "2026-12-13T08:00:00Z",
+     "entry_price": 0.04789,
+     "notional": 25000.0,
+     "sl": 0.0459744,
+     "tp": 0.05172120000000001,
+     "protect_stage": "initial",
+     "peak_price": 0.04789,
+     "unrealized": -21.25,
+     "backfill": false
+    }
+   ]
   }
  },
  "ghosts": [],
@@ -45,13 +187,19 @@
   "increment_usdt": 0.0,
   "increment_R": 0.0,
   "increment_unrealized": 0.0,
-  "veto_count": 0,
+  "veto_count": 1,
   "veto_closed_count": 0,
   "veto_hit_rate": 0.0,
   "missed_reviews": 0,
   "backfill_pnl": 0.0
  },
- "equity_curve": [],
+ "equity_curve": [
+  {
+   "t": "2026-12-13T08:00:00Z",
+   "A": 99903.07986476376,
+   "B": 100000.0
+  }
+ ],
  "identity_check": {
   "ok": true,
   "max_abs_diff": 0.0
