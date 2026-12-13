@@ -19,16 +19,16 @@
   "half_spread_rate": 5e-05
  },
  "experiment_start": "2026-12-13T08:00:00Z",
- "latest_cycle": "2026-12-13T13:00:00Z",
- "updated_at": "2026-12-13T14:56:23Z",
- "tape_lag_hours": 0.1897317494032118,
+ "latest_cycle": "2026-12-13T14:00:00Z",
+ "updated_at": "2026-12-13T15:10:22Z",
+ "tape_lag_hours": 0.17298275750054254,
  "ledgers": {
   "A": {
-   "equity": 99457.6063470382,
-   "realized": -1042.5000000000018,
-   "unrealized": 500.10634703820915,
+   "equity": 100330.58337126428,
+   "realized": 930.8648980852349,
+   "unrealized": -600.2815268209547,
    "open_count": 5,
-   "closed_count": 1,
+   "closed_count": 2,
    "positions": [
     {
      "id": "A-00002",
@@ -41,7 +41,7 @@
      "tp": 43.3404,
      "protect_stage": "initial",
      "peak_price": 40.74,
-     "unrealized": 41.04753301768895,
+     "unrealized": -314.0484051831584,
      "backfill": false
     },
     {
@@ -55,7 +55,7 @@
      "tp": 0.13582080000000002,
      "protect_stage": "initial",
      "peak_price": 0.12799,
-     "unrealized": -275.7029262086548,
+     "unrealized": -112.69402035623726,
      "backfill": false
     },
     {
@@ -69,7 +69,7 @@
      "tp": 0.29734560000000004,
      "protect_stage": "initial",
      "peak_price": 0.27562,
-     "unrealized": -35.778548597994465,
+     "unrealized": -39.41068574749686,
      "backfill": false
     },
     {
@@ -83,31 +83,31 @@
      "tp": 0.05172120000000001,
      "protect_stage": "initial",
      "peak_price": 0.04812,
-     "unrealized": -250.9430465650464,
+     "unrealized": -146.53711630820845,
      "backfill": false
     },
     {
-     "id": "A-00011",
+     "id": "A-00013",
      "symbol": "EVAA",
      "side": "short",
-     "entry_time": "2026-12-13T10:00:00Z",
-     "entry_price": 0.6476,
+     "entry_time": "2026-12-13T14:00:00Z",
+     "entry_price": 0.5942,
      "notional": 25000.0,
-     "sl": 0.6476,
-     "tp": 0.595792,
-     "protect_stage": "breakeven",
-     "peak_price": 0.612,
-     "unrealized": 1021.4833353922158,
+     "sl": 0.617968,
+     "tp": 0.5466639999999999,
+     "protect_stage": "initial",
+     "peak_price": 0.5942,
+     "unrealized": 12.40870077414641,
      "backfill": false
     }
    ]
   },
   "B": {
-   "equity": 99457.6063470382,
-   "realized": -1042.5000000000018,
-   "unrealized": 500.10634703820915,
+   "equity": 100330.58337126428,
+   "realized": 930.8648980852349,
+   "unrealized": -600.2815268209547,
    "open_count": 5,
-   "closed_count": 1,
+   "closed_count": 2,
    "positions": [
     {
      "id": "B-00007",
@@ -120,7 +120,7 @@
      "tp": 43.3404,
      "protect_stage": "initial",
      "peak_price": 40.74,
-     "unrealized": 41.04753301768895,
+     "unrealized": -314.0484051831584,
      "backfill": false
     },
     {
@@ -134,7 +134,7 @@
      "tp": 0.13582080000000002,
      "protect_stage": "initial",
      "peak_price": 0.12799,
-     "unrealized": -275.7029262086548,
+     "unrealized": -112.69402035623726,
      "backfill": false
     },
     {
@@ -148,7 +148,7 @@
      "tp": 0.29734560000000004,
      "protect_stage": "initial",
      "peak_price": 0.27562,
-     "unrealized": -35.778548597994465,
+     "unrealized": -39.41068574749686,
      "backfill": false
     },
     {
@@ -162,21 +162,21 @@
      "tp": 0.05172120000000001,
      "protect_stage": "initial",
      "peak_price": 0.04812,
-     "unrealized": -250.9430465650464,
+     "unrealized": -146.53711630820845,
      "backfill": false
     },
     {
-     "id": "B-00012",
+     "id": "B-00014",
      "symbol": "EVAA",
      "side": "short",
-     "entry_time": "2026-12-13T10:00:00Z",
-     "entry_price": 0.6476,
+     "entry_time": "2026-12-13T14:00:00Z",
+     "entry_price": 0.5942,
      "notional": 25000.0,
-     "sl": 0.6476,
-     "tp": 0.595792,
-     "protect_stage": "breakeven",
-     "peak_price": 0.612,
-     "unrealized": 1021.4833353922158,
+     "sl": 0.617968,
+     "tp": 0.5466639999999999,
+     "protect_stage": "initial",
+     "peak_price": 0.5942,
+     "unrealized": 12.40870077414641,
      "backfill": false
     }
    ]
@@ -187,7 +187,7 @@
   "increment_usdt": 0.0,
   "increment_R": 0.0,
   "increment_unrealized": 0.0,
-  "veto_count": 6,
+  "veto_count": 7,
   "veto_closed_count": 0,
   "veto_hit_rate": 0.0,
   "missed_reviews": 0,
@@ -223,6 +223,11 @@
    "t": "2026-12-13T13:00:00Z",
    "A": 99457.6063470382,
    "B": 99457.6063470382
+  },
+  {
+   "t": "2026-12-13T14:00:00Z",
+   "A": 100330.58337126428,
+   "B": 100318.17467049013
   }
  ],
  "identity_check": {
