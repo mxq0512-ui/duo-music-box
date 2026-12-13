@@ -19,14 +19,14 @@
   "half_spread_rate": 5e-05
  },
  "experiment_start": "2026-12-13T08:00:00Z",
- "latest_cycle": "2026-12-13T10:00:00Z",
- "updated_at": "2026-12-13T11:44:09Z",
- "tape_lag_hours": 0.2359879096815321,
+ "latest_cycle": "2026-12-13T11:00:00Z",
+ "updated_at": "2026-12-13T12:13:28Z",
+ "tape_lag_hours": 0.22462910861545138,
  "ledgers": {
   "A": {
-   "equity": 98939.96187951561,
+   "equity": 99133.78713684126,
    "realized": -1042.5000000000018,
-   "unrealized": -17.538120484387974,
+   "unrealized": 176.287136841257,
    "open_count": 5,
    "closed_count": 1,
    "positions": [
@@ -41,7 +41,7 @@
      "tp": 43.3404,
      "protect_stage": "initial",
      "peak_price": 40.74,
-     "unrealized": 284.00791178669,
+     "unrealized": 171.8723523548437,
      "backfill": false
     },
     {
@@ -55,7 +55,7 @@
      "tp": 0.13582080000000002,
      "protect_stage": "initial",
      "peak_price": 0.12799,
-     "unrealized": -160.40394402035744,
+     "unrealized": -226.00508905852752,
      "backfill": false
     },
     {
@@ -68,8 +68,8 @@
      "sl": 0.2643072,
      "tp": 0.29734560000000004,
      "protect_stage": "initial",
-     "peak_price": 0.27551,
-     "unrealized": -17.617862850502643,
+     "peak_price": 0.27562,
+     "unrealized": -56.66333720761309,
      "backfill": false
     },
     {
@@ -83,7 +83,7 @@
      "tp": 0.05172120000000001,
      "protect_stage": "initial",
      "peak_price": 0.04812,
-     "unrealized": -109.99504071831461,
+     "unrealized": -193.5197849237857,
      "backfill": false
     },
     {
@@ -93,19 +93,19 @@
      "entry_time": "2026-12-13T10:00:00Z",
      "entry_price": 0.6476,
      "notional": 25000.0,
-     "sl": 0.673504,
+     "sl": 0.6476,
      "tp": 0.595792,
-     "protect_stage": "initial",
-     "peak_price": 0.6476,
-     "unrealized": -13.529184681903258,
+     "protect_stage": "breakeven",
+     "peak_price": 0.6192,
+     "unrealized": 480.6029956763396,
      "backfill": false
     }
    ]
   },
   "B": {
-   "equity": 98939.96187951561,
+   "equity": 99133.78713684126,
    "realized": -1042.5000000000018,
-   "unrealized": -17.538120484387974,
+   "unrealized": 176.287136841257,
    "open_count": 5,
    "closed_count": 1,
    "positions": [
@@ -120,7 +120,7 @@
      "tp": 43.3404,
      "protect_stage": "initial",
      "peak_price": 40.74,
-     "unrealized": 284.00791178669,
+     "unrealized": 171.8723523548437,
      "backfill": false
     },
     {
@@ -134,7 +134,7 @@
      "tp": 0.13582080000000002,
      "protect_stage": "initial",
      "peak_price": 0.12799,
-     "unrealized": -160.40394402035744,
+     "unrealized": -226.00508905852752,
      "backfill": false
     },
     {
@@ -147,8 +147,8 @@
      "sl": 0.2643072,
      "tp": 0.29734560000000004,
      "protect_stage": "initial",
-     "peak_price": 0.27551,
-     "unrealized": -17.617862850502643,
+     "peak_price": 0.27562,
+     "unrealized": -56.66333720761309,
      "backfill": false
     },
     {
@@ -162,7 +162,7 @@
      "tp": 0.05172120000000001,
      "protect_stage": "initial",
      "peak_price": 0.04812,
-     "unrealized": -109.99504071831461,
+     "unrealized": -193.5197849237857,
      "backfill": false
     },
     {
@@ -172,11 +172,11 @@
      "entry_time": "2026-12-13T10:00:00Z",
      "entry_price": 0.6476,
      "notional": 25000.0,
-     "sl": 0.673504,
+     "sl": 0.6476,
      "tp": 0.595792,
-     "protect_stage": "initial",
-     "peak_price": 0.6476,
-     "unrealized": -13.529184681903258,
+     "protect_stage": "breakeven",
+     "peak_price": 0.6192,
+     "unrealized": 480.6029956763396,
      "backfill": false
     }
    ]
@@ -187,7 +187,7 @@
   "increment_usdt": 0.0,
   "increment_R": 0.0,
   "increment_unrealized": 0.0,
-  "veto_count": 3,
+  "veto_count": 4,
   "veto_closed_count": 0,
   "veto_hit_rate": 0.0,
   "missed_reviews": 0,
@@ -208,6 +208,11 @@
    "t": "2026-12-13T10:00:00Z",
    "A": 98939.96187951561,
    "B": 98953.49106419751
+  },
+  {
+   "t": "2026-12-13T11:00:00Z",
+   "A": 99133.78713684126,
+   "B": 99133.78713684126
   }
  ],
  "identity_check": {
