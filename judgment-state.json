@@ -19,14 +19,14 @@
   "half_spread_rate": 5e-05
  },
  "experiment_start": "2026-12-13T08:00:00Z",
- "latest_cycle": "2026-12-14T13:00:00Z",
- "updated_at": "2026-12-14T15:00:39Z",
- "tape_lag_hours": 0.2609410902235243,
+ "latest_cycle": "2026-12-14T14:00:00Z",
+ "updated_at": "2026-12-14T15:08:48Z",
+ "tape_lag_hours": 0.14690889777289495,
  "ledgers": {
   "A": {
-   "equity": 98762.10991107306,
+   "equity": 98991.73870429705,
    "realized": -214.96138417892644,
-   "unrealized": -1022.9287047480149,
+   "unrealized": -793.2999115240207,
    "open_count": 5,
    "closed_count": 5,
    "positions": [
@@ -41,7 +41,7 @@
      "tp": 43.3404,
      "protect_stage": "initial",
      "peak_price": 40.74,
-     "unrealized": -433.8274931472736,
+     "unrealized": -321.6919337154273,
      "backfill": false
     },
     {
@@ -55,7 +55,7 @@
      "tp": 0.13582080000000002,
      "protect_stage": "initial",
      "peak_price": 0.12799,
-     "unrealized": -817.5763072519114,
+     "unrealized": -803.6609128498757,
      "backfill": false
     },
     {
@@ -83,7 +83,7 @@
      "tp": 0.05172120000000001,
      "protect_stage": "initial",
      "peak_price": 0.04857,
-     "unrealized": -249.41251096262417,
+     "unrealized": -186.76895280851994,
      "backfill": false
     },
     {
@@ -96,16 +96,16 @@
      "sl": 743.1424,
      "tp": 657.3951999999999,
      "protect_stage": "initial",
-     "peak_price": 705.71,
-     "unrealized": 277.59096506941034,
+     "peak_price": 701.07,
+     "unrealized": 318.52524630541825,
      "backfill": false
     }
    ]
   },
   "B": {
-   "equity": 98762.10991107306,
+   "equity": 98991.73870429705,
    "realized": -214.96138417892644,
-   "unrealized": -1022.9287047480149,
+   "unrealized": -793.2999115240207,
    "open_count": 5,
    "closed_count": 5,
    "positions": [
@@ -120,7 +120,7 @@
      "tp": 43.3404,
      "protect_stage": "initial",
      "peak_price": 40.74,
-     "unrealized": -433.8274931472736,
+     "unrealized": -321.6919337154273,
      "backfill": false
     },
     {
@@ -134,7 +134,7 @@
      "tp": 0.13582080000000002,
      "protect_stage": "initial",
      "peak_price": 0.12799,
-     "unrealized": -817.5763072519114,
+     "unrealized": -803.6609128498757,
      "backfill": false
     },
     {
@@ -162,7 +162,7 @@
      "tp": 0.05172120000000001,
      "protect_stage": "initial",
      "peak_price": 0.04857,
-     "unrealized": -249.41251096262417,
+     "unrealized": -186.76895280851994,
      "backfill": false
     },
     {
@@ -175,8 +175,8 @@
      "sl": 743.1424,
      "tp": 657.3951999999999,
      "protect_stage": "initial",
-     "peak_price": 705.71,
-     "unrealized": 277.59096506941034,
+     "peak_price": 701.07,
+     "unrealized": 318.52524630541825,
      "backfill": false
     }
    ]
@@ -343,6 +343,11 @@
    "t": "2026-12-14T13:00:00Z",
    "A": 98762.10991107306,
    "B": 98762.10991107306
+  },
+  {
+   "t": "2026-12-14T14:00:00Z",
+   "A": 98991.73870429705,
+   "B": 98991.73870429705
   }
  ],
  "identity_check": {
