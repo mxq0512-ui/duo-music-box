@@ -19,14 +19,14 @@
   "half_spread_rate": 5e-05
  },
  "experiment_start": "2026-12-13T08:00:00Z",
- "latest_cycle": "2026-12-14T02:00:00Z",
- "updated_at": "2026-12-14T03:44:12Z",
- "tape_lag_hours": 0.23670251641167533,
+ "latest_cycle": "2026-12-14T05:00:00Z",
+ "updated_at": "2026-12-14T06:58:31Z",
+ "tape_lag_hours": 0.22535261942545573,
  "ledgers": {
   "A": {
-   "equity": 98926.52131612794,
+   "equity": 99763.96550105744,
    "realized": -154.1351019147653,
-   "unrealized": -919.3435819572913,
+   "unrealized": -81.89939702779037,
    "open_count": 5,
    "closed_count": 4,
    "positions": [
@@ -41,7 +41,7 @@
      "tp": 43.3404,
      "protect_stage": "initial",
      "peak_price": 40.74,
-     "unrealized": -227.33288562173271,
+     "unrealized": -59.12954647396104,
      "backfill": false
     },
     {
@@ -55,7 +55,7 @@
      "tp": 0.13582080000000002,
      "protect_stage": "initial",
      "peak_price": 0.12799,
-     "unrealized": -728.5810814249382,
+     "unrealized": -490.031463104329,
      "backfill": false
     },
     {
@@ -68,8 +68,8 @@
      "sl": 0.2643072,
      "tp": 0.29734560000000004,
      "protect_stage": "initial",
-     "peak_price": 0.27681,
-     "unrealized": 37.04253323405527,
+     "peak_price": 0.27775,
+     "unrealized": 183.23605350138058,
      "backfill": false
     },
     {
@@ -82,8 +82,8 @@
      "sl": 0.0459744,
      "tp": 0.05172120000000001,
      "protect_stage": "initial",
-     "peak_price": 0.04812,
-     "unrealized": -270.72450511589125,
+     "peak_price": 0.04821,
+     "unrealized": 52.93387868030969,
      "backfill": false
     },
     {
@@ -97,15 +97,15 @@
      "tp": 0.04000104,
      "protect_stage": "breakeven",
      "peak_price": 0.039232,
-     "unrealized": 270.25235697121536,
+     "unrealized": 231.09168036880942,
      "backfill": false
     }
    ]
   },
   "B": {
-   "equity": 98926.52131612794,
+   "equity": 99763.96550105744,
    "realized": -154.1351019147653,
-   "unrealized": -919.3435819572913,
+   "unrealized": -81.89939702779037,
    "open_count": 5,
    "closed_count": 4,
    "positions": [
@@ -120,7 +120,7 @@
      "tp": 43.3404,
      "protect_stage": "initial",
      "peak_price": 40.74,
-     "unrealized": -227.33288562173271,
+     "unrealized": -59.12954647396104,
      "backfill": false
     },
     {
@@ -134,7 +134,7 @@
      "tp": 0.13582080000000002,
      "protect_stage": "initial",
      "peak_price": 0.12799,
-     "unrealized": -728.5810814249382,
+     "unrealized": -490.031463104329,
      "backfill": false
     },
     {
@@ -147,8 +147,8 @@
      "sl": 0.2643072,
      "tp": 0.29734560000000004,
      "protect_stage": "initial",
-     "peak_price": 0.27681,
-     "unrealized": 37.04253323405527,
+     "peak_price": 0.27775,
+     "unrealized": 183.23605350138058,
      "backfill": false
     },
     {
@@ -161,8 +161,8 @@
      "sl": 0.0459744,
      "tp": 0.05172120000000001,
      "protect_stage": "initial",
-     "peak_price": 0.04812,
-     "unrealized": -270.72450511589125,
+     "peak_price": 0.04821,
+     "unrealized": 52.93387868030969,
      "backfill": false
     },
     {
@@ -176,7 +176,7 @@
      "tp": 0.04000104,
      "protect_stage": "breakeven",
      "peak_price": 0.039232,
-     "unrealized": 270.25235697121536,
+     "unrealized": 231.09168036880942,
      "backfill": false
     }
    ]
@@ -187,10 +187,10 @@
   "increment_usdt": 0.0,
   "increment_R": 0.0,
   "increment_unrealized": 0.0,
-  "veto_count": 16,
+  "veto_count": 18,
   "veto_closed_count": 0,
   "veto_hit_rate": 0.0,
-  "missed_reviews": 6,
+  "missed_reviews": 8,
   "backfill_pnl": 0.0
  },
  "equity_curve": [
@@ -288,6 +288,21 @@
    "t": "2026-12-14T02:00:00Z",
    "A": 98926.52131612794,
    "B": 98926.52131612794
+  },
+  {
+   "t": "2026-12-14T03:00:00Z",
+   "A": 99973.08854872575,
+   "B": 99973.08854872575
+  },
+  {
+   "t": "2026-12-14T04:00:00Z",
+   "A": 99965.70720250007,
+   "B": 99965.70720250007
+  },
+  {
+   "t": "2026-12-14T05:00:00Z",
+   "A": 99763.96550105744,
+   "B": 99763.96550105744
   }
  ],
  "identity_check": {
