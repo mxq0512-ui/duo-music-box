@@ -20,8 +20,8 @@
  },
  "experiment_start": "2026-12-13T08:00:00Z",
  "latest_cycle": "2026-12-14T06:00:00Z",
- "updated_at": "2026-12-14T07:15:34Z",
- "tape_lag_hours": 0.2594525027804904,
+ "updated_at": "2026-12-14T07:26:08Z",
+ "tape_lag_hours": 0.18576506808810764,
  "ledgers": {
   "A": {
    "equity": 99284.55988839513,
