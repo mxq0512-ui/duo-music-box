@@ -1,235 +1,148 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>八音盒礼物</title>
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>大覚株式会社 DAJUE INC.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Serif+JP:wght@400;600;900&family=Noto+Serif+SC:wght@400;600;900&display=swap" rel="stylesheet">
 <style>
-  :root { color-scheme: dark; }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  body {
-    min-height: 100vh;
-    background: radial-gradient(120% 90% at 50% 0%, #3a2415 0%, #241610 55%, #150d08 100%);
-    color: #f3e5c0;
-    font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
-    display: flex; align-items: center; justify-content: center;
-    padding: 22px 14px 30px;
-  }
-  .card {
-    width: 100%; max-width: 520px;
-    background: linear-gradient(180deg, rgba(255,214,120,.06), rgba(0,0,0,.18));
-    border: 1px solid rgba(212,175,55,.45);
-    border-radius: 18px;
-    padding: 26px 20px 22px;
-    box-shadow: 0 18px 50px rgba(0,0,0,.55), inset 0 1px 0 rgba(255,220,140,.15);
-    text-align: center;
-  }
-  .brand { font-size: 11px; letter-spacing: .42em; color: #c9a227; text-transform: uppercase; }
-  .brand::before, .brand::after { content: "✦"; letter-spacing: 0; margin: 0 10px; color: rgba(212,175,55,.6); }
-  h1 {
-    font-family: "Songti SC", "Noto Serif SC", serif;
-    font-size: 27px; font-weight: 600; margin: 14px 0 4px; color: #f7ead0;
-  }
-  .melody-name { font-size: 14px; color: #d8b25c; margin-bottom: 12px; }
-  .message {
-    font-size: 15px; line-height: 1.75; color: #e8d9b8;
-    white-space: pre-wrap; word-break: break-word;
-    margin: 0 auto 18px; max-width: 42ch;
-  }
-  .stage {
-    background: linear-gradient(180deg, #1c110a, #120b06);
-    border: 1px solid rgba(212,175,55,.30);
-    border-radius: 12px;
-    padding: 12px 10px 10px;
-  }
-  canvas { width: 100%; display: block; }
-  .progress { height: 3px; background: rgba(212,175,55,.18); border-radius: 2px; margin-top: 10px; overflow: hidden; }
-  .progress > div { height: 100%; width: 0%; background: linear-gradient(90deg, #a87f1f, #f0cd6a); }
-  .controls { margin-top: 20px; display: flex; align-items: center; justify-content: center; gap: 16px; }
-  #playBtn {
-    width: 72px; height: 72px; border-radius: 50%;
-    border: 1px solid #e8c95c;
-    background: radial-gradient(120% 120% at 32% 28%, #f4d878 0%, #c9a227 45%, #8a6a14 100%);
-    color: #2a1c05; font-size: 27px; line-height: 1;
-    box-shadow: 0 8px 22px rgba(0,0,0,.5), inset 0 2px 3px rgba(255,255,255,.55), inset 0 -4px 8px rgba(60,40,0,.45);
-    cursor: pointer; -webkit-tap-highlight-color: transparent;
-  }
-  #playBtn:active { transform: scale(.96); }
-  .hint { font-size: 12px; color: rgba(232,217,184,.55); }
-  .meta { margin-top: 16px; font-size: 12px; color: rgba(232,217,184,.5); }
-  .foot { margin-top: 18px; font-size: 11px; letter-spacing: .18em; color: rgba(201,162,39,.55); }
-</style>
-</head>
-<body>
-  <main class="card">
-    <div class="brand">Duo Music Box</div>
-    <h1 id="giftTitle">八音盒礼物</h1>
-    <div class="melody-name" id="melodyName"></div>
-    <p class="message" id="giftMessage"></p>
-    <div class="stage">
-      <canvas id="pins"></canvas>
-      <div class="progress"><div id="bar"></div></div>
-    </div>
-    <div class="controls">
-      <button id="playBtn" aria-label="播放">▶</button>
-    </div>
-    <div class="hint" id="hint">点播放键，八音盒就转起来了</div>
-    <div class="meta" id="meta"></div>
-    <div class="foot">无需安装 App · 本文件离线可播放</div>
-  </main>
+*{box-sizing:border-box;margin:0}
+body{background:#0c0a09;color:#e7e5e4;font-family:"Noto Serif JP","Noto Serif SC","Hiragino Mincho ProN",serif;padding-bottom:70px}
+header{position:sticky;top:0;background:rgba(12,10,9,.94);backdrop-filter:blur(8px);border-bottom:1px solid #292524;z-index:20;padding:14px 22px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.logo{font-size:23px;letter-spacing:7px;color:#fafaf9;font-weight:900;white-space:nowrap}
+.logo small{display:block;font-size:9px;letter-spacing:4px;color:#a8a29e;font-family:"Cormorant Garamond",serif}
+#langBtn{background:transparent;border:1px solid #b45309;color:#f59e0b;padding:7px 16px;letter-spacing:2px;font-size:13px;cursor:pointer;white-space:nowrap}
+nav{display:flex;gap:6px;overflow-x:auto;background:#141110;padding:10px 14px;position:sticky;top:68px;z-index:19;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav button{flex:1;background:transparent;color:#d6d3d1;border:1px solid #292524;border-radius:999px;padding:9px 10px;font-size:13px;letter-spacing:2px;white-space:nowrap;cursor:pointer;font-family:inherit}
+nav button.on{background:#92400e;color:#fff;border-color:#92400e}
+.hero{text-align:center;padding:84px 20px 64px;background:radial-gradient(ellipse at 50% 0%,#292524 0%,#0c0a09 65%)}
+.kicker{letter-spacing:6px;color:#f59e0b;font-size:11px}
+.hero h1{font-size:clamp(30px,6vw,48px);line-height:1.6;letter-spacing:4px;color:#fafaf9;font-weight:900;margin-top:22px}
+.hero p{margin-top:20px;color:#d6d3d1;line-height:2.1;font-size:15px}
+.line{width:64px;height:1px;background:#b45309;margin:32px auto}
+.price-badge{display:inline-block;border:1px solid #b45309;color:#f59e0b;padding:12px 28px;letter-spacing:2px;font-size:15px}
+.wrap{max-width:920px;margin:auto;padding:28px 22px}
+h2{color:#fafaf9;letter-spacing:7px;font-size:23px;margin:26px 0 8px;text-align:center;font-weight:900}
+.sub{text-align:center;color:#a8a29e;font-size:11px;letter-spacing:4px;margin-bottom:30px;font-family:"Cormorant Garamond",serif}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.card{border:1px solid #292524;background:#141110;padding:30px 26px}
+.card .no{font-family:"Cormorant Garamond",serif;color:#f59e0b;font-size:15px;letter-spacing:3px}
+.card b{display:block;font-size:19px;letter-spacing:3px;color:#fafaf9;margin:10px 0}
+.card div{color:#a8a29e;font-size:14px;line-height:2}
+p.lead{line-height:2.2;color:#d6d3d1;font-size:15px}
+table{width:100%;border-collapse:collapse;border:1px solid #292524}
+td,th{padding:16px;border-bottom:1px solid #292524;text-align:left;font-size:14px;line-height:1.8}
+th{background:#141110;color:#f59e0b;letter-spacing:2px}
+td.p{color:#f59e0b;white-space:nowrap;font-weight:600}
+.note{color:#78716c;font-size:13px;line-height:2;margin-top:14px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;text-align:center}
+.step{border:1px solid #292524;background:#141110;padding:26px 16px}
+.step .n{font-family:"Cormorant Garamond",serif;font-size:34px;color:#f59e0b}
+.step b{display:block;letter-spacing:3px;margin:8px 0;color:#fafaf9}
+.step div{color:#a8a29e;font-size:13px;line-height:1.9}
+.info{border:1px solid #292524;background:#141110;padding:28px;line-height:2.2;font-size:14px}
+.info b{color:#f59e0b;letter-spacing:2px}
+.page{display:none}.page.on{display:block}
+.bottom{position:fixed;bottom:0;left:0;right:0;display:grid;grid-template-columns:1fr 1fr;z-index:20}
+.bottom a{text-align:center;padding:16px;text-decoration:none;letter-spacing:3px;font-size:14px}
+.mail{background:#92400e;color:#fff}.tel{background:#1c1917;color:#f59e0b;border-top:1px solid #292524}
+footer{text-align:center;color:#57534e;font-size:11px;padding:32px;letter-spacing:2px}
+@media(max-width:640px){.logo{font-size:19px;letter-spacing:5px}nav{top:62px}td,th{padding:12px 10px;font-size:13px}}
+</style></head><body>
+<header><div class="logo">大覚株式会社<small>DAJUE INC. — OSAKA, JAPAN</small></div>
+<button id="langBtn" onclick="toggleLang()">中文</button></header>
+<nav>
+<button class="on" onclick="show(0,this)" data-jp="ホーム" data-cn="首页">ホーム</button>
+<button onclick="show(1,this)" data-jp="ホームページ制作" data-cn="网站建设">ホームページ制作</button>
+<button onclick="show(2,this)" data-jp="企業コンサルティング" data-cn="企业咨询">企業コンサルティング</button>
+<button onclick="show(3,this)" data-jp="AIワークフロー" data-cn="AI工作流">AIワークフロー</button>
+<button onclick="show(4,this)" data-jp="料金" data-cn="料金">料金</button>
+<button onclick="show(5,this)" data-jp="会社概要" data-cn="公司概要">会社概要</button>
+</nav>
+
+<section class="page on">
+<div class="hero"><div class="kicker">WEB DESIGN × CONSULTING × AI</div>
+<h1 data-jp="お店の価値を、正しく伝える。" data-cn="让店铺的价值，被正确看见。">お店の価値を、正しく伝える。</h1>
+<p data-jp="ホームページ制作から市場調査・経営コンサルティング、AIワークフロー構築まで。大阪の店舗と企業の「伝わる力」を高めます。" data-cn="从网站建设到市场调研、经营咨询与AI工作流搭建，提升大阪店铺与企业的传达力。">ホームページ制作から市場調査・経営コンサルティング、AIワークフロー構築まで。大阪の店舗と企業の「伝わる力」を高めます。</p>
+<div class="line"></div>
+<div class="price-badge" data-jp="ホームページ制作 50,000円 ＋ 月額 9,800円" data-cn="网站建设 50,000日元 ＋ 月费 9,800日元">ホームページ制作 50,000円 ＋ 月額 9,800円</div>
+<p style="font-size:12px;color:#a8a29e" data-jp="ドメインは店舗名義｜契約の縛りなし｜中文対応可" data-cn="域名归店铺所有｜无合同绑定｜可中文沟通">ドメインは店舗名義｜契約の縛りなし｜中文対応可</p></div>
+<div class="wrap"><h2 data-jp="事業内容" data-cn="业务内容">事業内容</h2><div class="sub">SERVICES</div>
+<div class="grid">
+<div class="card"><div class="no">01</div><b data-jp="ホームページ制作" data-cn="网站建设">ホームページ制作</b><div data-jp="飲食店・サロン向け。予約・地図・メニュー掲載まで一括対応、専用サンプル無料。" data-cn="面向餐厅与美容SPA。预约、地图、菜单一括对应，专属样稿免费。">飲食店・サロン向け。予約・地図・メニュー掲載まで一括対応、専用サンプル無料。</div></div>
+<div class="card"><div class="no">02</div><b data-jp="企業コンサルティング" data-cn="企业咨询">企業コンサルティング</b><div data-jp="市場調査・競合分析・顧客調査から戦略立案と実行支援まで。" data-cn="从市场调研、竞合分析、顾客调查到战略立案与执行支援。">市場調査・競合分析・顧客調査から戦略立案と実行支援まで。</div></div>
+<div class="card"><div class="no">03</div><b data-jp="AIワークフロー構築" data-cn="AI工作流搭建">AIワークフロー構築</b><div data-jp="問い合わせ自動応答、予約自動化、文書生成、データ集計を仕組み化。" data-cn="咨询自动应答、预约自动化、文档生成、数据汇总，系统化落地。">問い合わせ自動応答、予約自動化、文書生成、データ集計を仕組み化。</div></div>
+</div></div></section>
+
+<section class="page"><div class="wrap">
+<h2 data-jp="ホームページ制作" data-cn="网站建设">ホームページ制作</h2><div class="sub">WEB DESIGN</div>
+<p class="lead" data-jp="飲食店・美容サロン・SPAの集客に強いホームページを制作します。スマートフォン対応、メニュー・料金掲載、オンライン予約、Googleマップ連携まで。ご依頼前に貴店専用のサンプルを無料で作成し、完成イメージを見てからご判断いただけます。" data-cn="为餐厅、美容院、SPA打造能带来客人的网站。手机适配、菜单价格刊登、在线预约、Google地图联动。委托前免费制作贵店专属样稿，看过效果再决定。">飲食店・美容サロン・SPAの集客に強いホームページを制作します。スマートフォン対応、メニュー・料金掲載、オンライン予約、Googleマップ連携まで。ご依頼前に貴店専用のサンプルを無料で作成し、完成イメージを見てからご判断いただけます。</p>
+<div class="grid" style="margin-top:22px">
+<div class="card"><b data-jp="制作費 50,000円" data-cn="制作费 50,000日元">制作費 50,000円</b><div data-jp="一回限り。伝統的な制作会社の数分の一の価格。" data-cn="一次性收费，仅为传统制作公司的几分之一。">一回限り。伝統的な制作会社の数分の一の価格。</div></div>
+<div class="card"><b data-jp="月額 9,800円" data-cn="月费 9,800日元">月額 9,800円</b><div data-jp="サーバー・ドメイン管理と月2回までの更新込み。" data-cn="含服务器、域名管理与每月两次更新。">サーバー・ドメイン管理と月2回までの更新込み。</div></div>
+<div class="card"><b data-jp="ドメインは店舗名義" data-cn="域名归店铺所有">ドメインは店舗名義</b><div data-jp="解約後もそのまま使用可。最低契約期間・違約金なし。" data-cn="解约后仍可继续使用，无最低期限与违约金。">解約後もそのまま使用可。最低契約期間・違約金なし。</div></div>
+</div>
+<h2 data-jp="ご依頼の流れ" data-cn="委托流程">ご依頼の流れ</h2><div class="sub">FLOW</div>
+<div class="steps">
+<div class="step"><div class="n">1</div><b data-jp="無料サンプル" data-cn="免费样稿">無料サンプル</b><div data-jp="貴店専用サンプルを作成" data-cn="制作贵店专属样稿">貴店専用サンプルを作成</div></div>
+<div class="step"><div class="n">2</div><b data-jp="15分ご説明" data-cn="15分钟说明">15分ご説明</b><div data-jp="お店に伺ってご説明" data-cn="上门说明内容与料金">お店に伺ってご説明</div></div>
+<div class="step"><div class="n">3</div><b data-jp="制作・公開" data-cn="制作上线">制作・公開</b><div data-jp="最短1週間で公開" data-cn="最快一周上线">最短1週間で公開</div></div>
+<div class="step"><div class="n">4</div><b data-jp="運用・改善" data-cn="运维改善">運用・改善</b><div data-jp="更新と集客を継続支援" data-cn="持续支援更新与获客">更新と集客を継続支援</div></div>
+</div></div></section>
+
+<section class="page"><div class="wrap">
+<h2 data-jp="企業コンサルティング" data-cn="企业咨询">企業コンサルティング</h2><div class="sub">MARKET RESEARCH &amp; CONSULTING</div>
+<p class="lead" data-jp="出店・新商品・新規事業の前に、勘ではなくデータで判断するために。商圏分析、競合調査、顧客アンケート、インバウンド需要の把握まで、日中両市場の知見を活かして調査・分析し、経営判断にそのまま使えるレポートをご提出します。" data-cn="在开店、新品、新业务之前，用数据代替直觉判断。商圈分析、竞合调查、顾客问卷、入境需求把握，凭借中日双市场经验调研分析，交付可直接用于经营决策的报告。">出店・新商品・新規事業の前に、勘ではなくデータで判断するために。商圏分析、競合調査、顧客アンケート、インバウンド需要の把握まで、日中両市場の知見を活かして調査・分析し、経営判断にそのまま使えるレポートをご提出します。</p>
+<div class="grid" style="margin-top:22px">
+<div class="card"><b data-jp="商圏・立地調査" data-cn="商圈与选址调研">商圏・立地調査</b><div data-jp="人口・客層・競合分布から出店適地を評価。" data-cn="从人口、客层、竞合分布评估开店选址。">人口・客層・競合分布から出店適地を評価。</div></div>
+<div class="card"><b data-jp="競合分析" data-cn="竞合分析">競合分析</b><div data-jp="価格・メニュー・集客手法のベンチマーク。" data-cn="价格、菜单、获客手法的对标分析。">価格・メニュー・集客手法のベンチマーク。</div></div>
+<div class="card"><b data-jp="顧客調査" data-cn="顾客调研">顧客調査</b><div data-jp="アンケート設計・実施・分析と改善提案。" data-cn="问卷设计、实施、分析与改善提案。">アンケート設計・実施・分析と改善提案。</div></div>
+</div>
+<p class="note" data-jp="※ 料金は内容に応じてお見積り。初回相談は無料です。" data-cn="※ 料金按内容报价，首次咨询免费。">※ 料金は内容に応じてお見積り。初回相談は無料です。</p>
+</div></section>
+
+<section class="page"><div class="wrap">
+<h2 data-jp="AIワークフロー構築" data-cn="AI工作流搭建">AIワークフロー構築</h2><div class="sub">AI WORKFLOW SOLUTIONS</div>
+<p class="lead" data-jp="「AIを導入したいが、何から始めればよいか分からない」企業のために、業務の棚卸しからAIワークフローの設計・構築・定着まで一貫支援。単なるツール導入ではなく、現場で回り続ける仕組みとして設計します。" data-cn="为「想引入AI却不知从何下手」的企业，从业务梳理到AI工作流设计、搭建、落地一贯支援。不是简单装工具，而是设计成现场能持续运转的机制。">「AIを導入したいが、何から始めればよいか分からない」企業のために、業務の棚卸しからAIワークフローの設計・構築・定着まで一貫支援。単なるツール導入ではなく、現場で回り続ける仕組みとして設計します。</p>
+<div class="grid" style="margin-top:22px">
+<div class="card"><b data-jp="問い合わせ・予約の自動化" data-cn="咨询与预约自动化">問い合わせ・予約の自動化</b><div data-jp="AIチャット・電話応答・予約受付を24時間自動化。" data-cn="AI聊天、电话应答、预约受理24小时自动化。">AIチャット・電話応答・予約受付を24時間自動化。</div></div>
+<div class="card"><b data-jp="文書・コンテンツ生成" data-cn="文档与内容生成">文書・コンテンツ生成</b><div data-jp="見積書・報告書・SNS投稿・多言語翻訳を高速化。" data-cn="报价单、报告、社交投稿、多语言翻译高速化。">見積書・報告書・SNS投稿・多言語翻訳を高速化。</div></div>
+<div class="card"><b data-jp="データ集計・レポート" data-cn="数据汇总与报表">データ集計・レポート</b><div data-jp="売上・顧客データの集計とレポートを自動化。" data-cn="销售与顾客数据汇总、报表自动生成。">売上・顧客データの集計とレポートを自動化。</div></div>
+<div class="card"><b data-jp="社内ナレッジ活用" data-cn="企业知识活用">社内ナレッジ活用</b><div data-jp="社内文書をAIが検索・回答し、教育と引き継ぎを効率化。" data-cn="AI检索回答内部文档，提升培训与交接效率。">社内文書をAIが検索・回答し、教育と引き継ぎを効率化。</div></div>
+</div>
+<p class="note" data-jp="※ 料金は業務内容に応じてお見積り。初回相談・業務棚卸しは無料です。" data-cn="※ 料金按业务内容报价，首次咨询与业务梳理免费。">※ 料金は業務内容に応じてお見積り。初回相談・業務棚卸しは無料です。</p>
+</div></section>
+
+<section class="page"><div class="wrap">
+<h2 data-jp="料金" data-cn="料金">料金</h2><div class="sub">PRICING</div>
+<table>
+<tr><th data-jp="項目" data-cn="项目">項目</th><th data-jp="内容" data-cn="内容">内容</th><th data-jp="料金" data-cn="料金">料金</th></tr>
+<tr><td data-jp="ホームページ制作" data-cn="网站建设">ホームページ制作</td><td data-jp="トップ＋メニュー＋店舗情報＋予約フォーム" data-cn="首页＋菜单＋店铺信息＋预约表单">トップ＋メニュー＋店舗情報＋予約フォーム</td><td class="p">50,000円</td></tr>
+<tr><td data-jp="保守・更新" data-cn="维护更新">保守・更新</td><td data-jp="サーバー・ドメイン管理、月2回までの更新" data-cn="服务器与域名管理，每月两次更新">サーバー・ドメイン管理、月2回までの更新</td><td class="p" data-jp="月額 9,800円" data-cn="月费 9,800日元">月額 9,800円</td></tr>
+<tr><td data-jp="専用サンプル作成" data-cn="专属样稿">専用サンプル作成</td><td data-jp="ご依頼前に貴店専用サンプルを提示" data-cn="委托前先呈现贵店专属样稿">ご依頼前に貴店専用サンプルを提示</td><td class="p" data-jp="無料" data-cn="免费">無料</td></tr>
+<tr><td data-jp="市場調査・コンサルティング" data-cn="市场调研与咨询">市場調査・コンサルティング</td><td data-jp="調査設計からレポート・改善提案まで" data-cn="从调研设计到报告与改善提案">調査設計からレポート・改善提案まで</td><td class="p" data-jp="要見積" data-cn="按需报价">要見積</td></tr>
+<tr><td data-jp="AIワークフロー構築" data-cn="AI工作流搭建">AIワークフロー構築</td><td data-jp="業務棚卸し・設計・構築・定着支援" data-cn="业务梳理、设计、搭建、落地支援">業務棚卸し・設計・構築・定着支援</td><td class="p" data-jp="要見積" data-cn="按需报价">要見積</td></tr>
+</table>
+<p class="note" data-jp="※ 表示価格は税込。ドメインは貴店名義、最低契約期間・違約金なし。コンサルティングとAI構築は初回相談無料。" data-cn="※ 价格含税。域名归店铺所有，无最低期限与违约金。咨询与AI搭建首次咨询免费。">※ 表示価格は税込。ドメインは貴店名義、最低契約期間・違約金なし。コンサルティングとAI構築は初回相談無料。</p>
+</div></section>
+
+<section class="page"><div class="wrap">
+<h2 data-jp="会社概要" data-cn="公司概要">会社概要</h2><div class="sub">COMPANY</div>
+<div class="info">
+<b data-jp="会社名" data-cn="公司名">会社名</b>　<span data-jp="大覚株式会社（DAJUE INC.）" data-cn="大覚株式会社（DAJUE INC.）">大覚株式会社（DAJUE INC.）</span><br>
+<b data-jp="代表" data-cn="代表">代表</b>　<span data-jp="馬小強（バ ショウキョウ）" data-cn="马小强">馬小強（バ ショウキョウ）</span><br>
+<b data-jp="所在地" data-cn="地址">所在地</b>　<span data-jp="大阪府大阪市中央区東心斎橋1丁目3番10号 富士通商ビル" data-cn="大阪府大阪市中央区东心斋桥1丁目3番10号 富士通商大楼">大阪府大阪市中央区東心斎橋1丁目3番10号 富士通商ビル</span><br>
+<b data-jp="事業内容" data-cn="业务内容">事業内容</b>　<span data-jp="ホームページ制作・運用支援／市場調査・企業コンサルティング／AIワークフロー構築" data-cn="网站建设与运维／市场调研与企业咨询／AI工作流搭建">ホームページ制作・運用支援／市場調査・企業コンサルティング／AIワークフロー構築</span><br>
+<b data-jp="連絡先" data-cn="联系方式">連絡先</b>　mxq0512@dajue.org　<span data-jp="電話担当：李晓敏 080-9756-6815" data-cn="电话担当：李晓敏 080-9756-6815">電話担当：李晓敏 080-9756-6815</span>
+</div></div></section>
+
+<footer>© DAJUE INC. — OSAKA, JAPAN</footer>
+<div class="bottom">
+<a class="mail" href="mailto:mxq0512@dajue.org" data-jp="メールで相談" data-cn="邮件咨询">メールで相談</a>
+<a class="tel" href="tel:08097566815" data-jp="電話担当：李" data-cn="电话担当：李晓敏">電話担当：李</a>
+</div>
 <script>
-"use strict";
-const GIFT = {"title": "八音盒礼物 · 小星星", "melodyName": "小星星", "message": "这是一份可以听的礼物——点播放键，小星星就转起来了。", "tempo": 100, "stepCount": 64, "events": [[0, 0, 2, 0.85], [2, 0, 2, 0.85], [4, 4, 2, 0.85], [6, 4, 2, 0.85], [8, 5, 2, 0.85], [10, 5, 2, 0.85], [12, 4, 4, 0.85], [16, 3, 2, 0.85], [18, 3, 2, 0.85], [20, 2, 2, 0.85], [22, 2, 2, 0.85], [24, 1, 2, 0.85], [26, 1, 2, 0.85], [28, 0, 4, 0.85], [32, 4, 2, 0.85], [34, 4, 2, 0.85], [36, 3, 2, 0.85], [38, 3, 2, 0.85], [40, 2, 2, 0.85], [42, 2, 2, 0.85], [44, 1, 4, 0.85], [48, 4, 2, 0.85], [50, 4, 2, 0.85], [52, 3, 2, 0.85], [54, 3, 2, 0.85], [56, 2, 2, 0.85], [58, 2, 2, 0.85], [60, 1, 4, 0.85]]};
-const FREQS = [523.25, 587.33, 659.25, 698.46, 783.99, 880.00, 987.77, 1046.50];
-const NOTE_NAMES = ["C5","D5","E5","F5","G5","A5","B5","C6"];
-const PARTIALS = [[1.00,1.00,0.85],[2.01,0.10,0.45],[3.98,0.34,0.30],[9.24,0.13,0.13],[16.80,0.05,0.06]];
-
-document.title = (GIFT.title || "八音盒礼物") + " · " + GIFT.melodyName;
-document.getElementById("giftTitle").textContent = GIFT.title || "八音盒礼物";
-document.getElementById("melodyName").textContent = "♪ " + GIFT.melodyName + " · " + GIFT.tempo + " BPM";
-document.getElementById("giftMessage").textContent = GIFT.message || "";
-document.getElementById("meta").textContent = GIFT.stepCount + " 步 · 8 音 · 与 App 相同的合成音色";
-
-const stepDur = 60 / GIFT.tempo / 2;
-const eventsByStep = new Map();
-for (const e of GIFT.events) {
-  if (!eventsByStep.has(e[0])) eventsByStep.set(e[0], []);
-  eventsByStep.get(e[0]).push(e);
-}
-
-let ctx = null, master = null, noiseBuf = null;
-let playing = false, timer = null;
-let nextStep = 0, nextStepTime = 0, loopStart = 0;
-let flashes = [];
-
-function ensureAudio() {
-  if (ctx) return;
-  ctx = new (window.AudioContext || window.webkitAudioContext)();
-  master = ctx.createGain();
-  master.gain.value = 0.9;
-  master.connect(ctx.destination);
-  noiseBuf = ctx.createBuffer(1, Math.floor(ctx.sampleRate * 0.03), ctx.sampleRate);
-  const d = noiseBuf.getChannelData(0);
-  for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * (1 - i / d.length);
-}
-
-function playTone(pitch, at, velocity) {
-  const f = FREQS[pitch];
-  const vel = velocity || 0.85;
-  for (const [ratio, amp, tau] of PARTIALS) {
-    const osc = ctx.createOscillator();
-    osc.type = "sine";
-    osc.frequency.value = f * ratio;
-    const g = ctx.createGain();
-    g.gain.setValueAtTime(0.0001, at);
-    g.gain.exponentialRampToValueAtTime(Math.max(0.0002, amp * vel * 0.30), at + 0.003);
-    g.gain.exponentialRampToValueAtTime(0.0001, at + Math.min(1.8, tau * 5.2));
-    osc.connect(g); g.connect(master);
-    osc.start(at); osc.stop(at + 1.85);
-  }
-  const src = ctx.createBufferSource();
-  src.buffer = noiseBuf;
-  const bp = ctx.createBiquadFilter();
-  bp.type = "bandpass"; bp.frequency.value = 3200; bp.Q.value = 0.9;
-  const ng = ctx.createGain();
-  ng.gain.setValueAtTime(0.14 * vel, at);
-  ng.gain.exponentialRampToValueAtTime(0.0001, at + 0.03);
-  src.connect(bp); bp.connect(ng); ng.connect(master);
-  src.start(at); src.stop(at + 0.04);
-  flashes.push({ step: nextStep, pitch: pitch, at: at });
-}
-
-function schedule() {
-  while (nextStepTime < ctx.currentTime + 0.15) {
-    const evs = eventsByStep.get(nextStep);
-    if (evs) for (const e of evs) playTone(e[1], nextStepTime, e[3]);
-    if (nextStep === 0) loopStart = nextStepTime;
-    nextStep += 1;
-    if (nextStep >= GIFT.stepCount) nextStep = 0;
-    nextStepTime += stepDur;
-  }
-}
-
-const btn = document.getElementById("playBtn");
-const hint = document.getElementById("hint");
-btn.addEventListener("click", async () => {
-  ensureAudio();
-  if (!playing) {
-    await ctx.resume();
-    playing = true;
-    btn.textContent = "❚❚";
-    hint.textContent = "正在播放 · 循环中";
-    if (nextStepTime < ctx.currentTime) { nextStep = 0; nextStepTime = ctx.currentTime + 0.06; loopStart = nextStepTime; flashes = []; }
-    schedule();
-    timer = setInterval(schedule, 40);
-  } else {
-    playing = false;
-    btn.textContent = "▶";
-    hint.textContent = "已暂停 · 再点继续";
-    clearInterval(timer);
-    await ctx.suspend();
-  }
-});
-
-// —— 音钉图（与 App 编曲表格同一布局：横轴步进、纵轴音高 C6 在上）——
-const canvas = document.getElementById("pins");
-const c2d = canvas.getContext("2d");
-function layout() {
-  const w = canvas.clientWidth, h = Math.round(w * 0.46);
-  const dpr = window.devicePixelRatio || 1;
-  canvas.width = w * dpr; canvas.height = h * dpr;
-  canvas.style.height = h + "px";
-  c2d.setTransform(dpr, 0, 0, dpr, 0, 0);
-}
-window.addEventListener("resize", layout);
-
-function draw() {
-  const w = canvas.clientWidth, h = canvas.clientHeight;
-  const cols = GIFT.stepCount, rows = 8;
-  const padL = 8, padR = 8, padT = 8, padB = 8;
-  const cw = (w - padL - padR) / cols, rh = (h - padT - padB) / rows;
-  c2d.clearRect(0, 0, w, h);
-  // 小节分隔（每 8 步）
-  c2d.strokeStyle = "rgba(212,175,55,0.13)";
-  c2d.lineWidth = 1;
-  for (let s = 0; s <= cols; s += 8) {
-    c2d.beginPath();
-    c2d.moveTo(padL + s * cw, padT - 3);
-    c2d.lineTo(padL + s * cw, h - padB + 3);
-    c2d.stroke();
-  }
-  let nowStep = -1;
-  if (ctx && playing) {
-    const pos = (ctx.currentTime - loopStart) / stepDur;
-    nowStep = Math.floor(pos) % cols;
-    document.getElementById("bar").style.width = ((pos % cols) / cols * 100) + "%";
-  }
-  if (nowStep >= 0) {
-    c2d.fillStyle = "rgba(240,205,106,0.10)";
-    c2d.fillRect(padL + nowStep * cw, padT - 4, cw, h - padT - padB + 8);
-  }
-  const now = ctx ? ctx.currentTime : 0;
-  flashes = flashes.filter(f => now - f.at < 0.30);
-  for (const e of GIFT.events) {
-    const x = padL + (e[0] + 0.5) * cw;
-    const y = padT + (7 - e[1] + 0.5) * rh;
-    const len = Math.max(1, e[2]) * cw;
-    const flash = flashes.some(f => f.step === e[0] && f.pitch === e[1]);
-    c2d.fillStyle = flash ? "#ffe98a" : "rgba(224,183,74,0.85)";
-    c2d.strokeStyle = flash ? "#fff3b0" : "rgba(120,84,20,0.9)";
-    c2d.lineWidth = 1;
-    c2d.beginPath();
-    c2d.arc(x, y, Math.min(4.2, cw * 0.30), 0, Math.PI * 2);
-    c2d.fill(); c2d.stroke();
-    if (e[2] > 1) {
-      c2d.fillStyle = flash ? "rgba(255,233,138,.75)" : "rgba(224,183,74,.40)";
-      c2d.fillRect(x, y - 1, len - cw * 0.5, 2);
-    }
-  }
-  requestAnimationFrame(draw);
-}
-layout();
-requestAnimationFrame(draw);
-</script>
-</body>
-</html>
+function show(i,btn){document.querySelectorAll('.page').forEach((p,j)=>p.classList.toggle('on',i===j));document.querySelectorAll('nav button').forEach(b=>b.classList.remove('on'));btn.classList.add('on');window.scrollTo(0,0)}
+var lang="ja";
+function toggleLang(){lang=(lang==="ja")?"cn":"ja";document.getElementById("langBtn").textContent=(lang==="ja")?"中文":"日本語";
+document.querySelectorAll("[data-jp]").forEach(function(el){el.textContent=el.dataset[lang];});
+document.documentElement.lang=(lang==="ja")?"ja":"zh-CN";}
+</script></body></html>
